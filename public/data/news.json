@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-11-29T19:39:38.075Z",
+  "lastUpdated": "2026-11-30T02:17:51.158Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "70ac6b75",
+      "title": "马尔芙大小姐下架，华纳又一次向哈迷出手了 - Sohu",
+      "date": "2026-11-30",
+      "category": "影视动态",
+      "summary": "马尔芙大小姐下架，华纳又一次向哈迷出手了",
+      "content": "马尔芙大小姐下架，华纳又一次向哈迷出手了",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1VwZTNLNkhrbGlQSGUwcFoxaDU3UFlyWXpFRDBZc3BmX1dRMGZBZGtKN3BzdFZSQVRXYXNnNkFhQUt5MEJrcEZGbmNITVFpUUdZQWdUSWN2TzAwcGc1eHl0OEZLVnlLVWdFelg0QkRUeTlldnVzYTlBa3FHQWZjb1dEZElPZWJu?oc=5"
+    },
     {
       "id": "611a0371",
       "title": "Insta360 X6哈利波特特别版登场挥动魔杖就能启动拍摄！ | 新闻 | U玩食| 東方網馬來西亞東方日報 - 马来西亚东方日报",
@@ -83,6 +103,26 @@
       "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96eXFsTDBkZi1JdDVTa2VoenQ4WWFHLWluckVZSEhrMGRNcmVEZTVkMzgzY2RNTURBc3dQOThfR2VvQTI1NDlBSzhaSVJ4cXppU21ucHBwdnNEWlhNMjFnOTlHRTJ6dzRYZ1lrLQ?oc=5"
     },
     {
+      "id": "1166209a",
+      "title": "对话｜哈利波特爱上“女版马尔福”， AI 短片海外走红，创作者回应侵权质疑 - 紫牛新闻",
+      "date": "2026-11-28",
+      "category": "综合资讯",
+      "summary": "对话｜哈利波特爱上“女版马尔福”， AI 短片海外走红，创作者回应侵权质疑",
+      "content": "对话｜哈利波特爱上“女版马尔福”， AI 短片海外走红，创作者回应侵权质疑",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTzJfRll5dkRYcHdrOWNpWGx4RXFxdWg1UWlaSWgtUzg0NUl1ZUR0TzdmNHR4bHZRUW1YbGt4M2phMWZrMGVCWHBmM21ycFVNZDNrU2xHMThROGxwaFdXMWFCUmhCdkJQ?oc=5"
+    },
+    {
       "id": "e6e898af",
       "title": "剧版哈利·波特究竟在回应谁的期待？ - 新浪财经_金融信息服务商",
       "date": "2026-11-28",
@@ -101,6 +141,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ocmw3UGNtNmZqRkJtbElkVm5sc0V3cHlnbV8yT0N6dFBQNElERFJ3LU1jMXBPamRuLU1xQnVabExFMThPWnVJbUZIWHFfaF9DTGF0TkZfRHI2ZkdDMXVPQmtMa1dDSWhKUVNtM0lSNTVBQ2xKZFJ3Sw?oc=5"
+    },
+    {
+      "id": "afabd698",
+      "title": "AI女版马份恋哈利爆红 作者借鉴梁朝伟眼神戏创作更为粉丝改结局 - 香港01",
+      "date": "2026-11-28",
+      "category": "影视动态",
+      "summary": "AI女版马份恋哈利爆红 作者借鉴梁朝伟眼神戏创作更为粉丝改结局",
+      "content": "AI女版马份恋哈利爆红 作者借鉴梁朝伟眼神戏创作更为粉丝改结局",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOVXA2c2QxOE1IVW9OV1duaVplREpUQ0lTTE15U0d4QzZaT1BjdV9NNklEZFRvU3M5N01DN1h3LWNmNHJVUUZWYWtTT2pMMmhCZWRHZWhKZ19xVFN2MlJnTHNJVk5ZR0VoQ1BPNFFYU2wwaE40ZlNDR1RYenFfd3VWQ0gwVkZTRy1tOEZ6R1dDZjhkbnlrSENhY1d6QVE2SEVZV3Rja21sTy1iVlFUcTc1VFpPRXV5dVFwRzUzYjVha253OTZ5ZnprNHhmaW5hekIzM1NqdEotRjhRYjNzXzlUbjZMNmpZMmZBWHVrNEhjbTFiRjhWZnVCNjVfY1hZVWZvTURWcUN0ajdNQWFRNjJKbWpieDJ5VnJTMlFsRW95UFpCTEZocmxFemNYa2NsWE4zVS12MUtVUkpRWG1jTkJ6YU40NkprZ1RxSGxkYlV5V0c0VGR5REFwaGRUVlZXd2NFZ1pZZ19vcUp5ZVNQTTBMSEpCNVptR1JKVlVEVFA2Z2I3WjZ2RVpySFF4NThHa0llaUFGTG9CLWJPZmZtY1M5TUw1eUt5NjRBOEdGbjFsZHNHUVFtQ1NxWjhzVVI4ejZIMlNUNko4ckxxR0xhUWc?oc=5"
     },
     {
       "id": "eeb3772d",
@@ -181,46 +241,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rRHlTamxiaHlHTmFUU2Q4VUdpbWdaSmYzOUh5RDBrWlJTUDlFT0drVG42eDlybkEydnl1ZFU2dHNaMHRQQnNuNnNaMVltaEZzLXJPaTc3X3VkS0xTUmplUFZSVQ?oc=5"
-    },
-    {
-      "id": "afabd698",
-      "title": "AI女版马份恋哈利爆红 作者借鉴梁朝伟眼神戏创作更为粉丝改结局 - 香港01",
-      "date": "2026-11-28",
-      "category": "影视动态",
-      "summary": "AI女版马份恋哈利爆红 作者借鉴梁朝伟眼神戏创作更为粉丝改结局",
-      "content": "AI女版马份恋哈利爆红 作者借鉴梁朝伟眼神戏创作更为粉丝改结局",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOVXA2c2QxOE1IVW9OV1duaVplREpUQ0lTTE15U0d4QzZaT1BjdV9NNklEZFRvU3M5N01DN1h3LWNmNHJVUUZWYWtTT2pMMmhCZWRHZWhKZ19xVFN2MlJnTHNJVk5ZR0VoQ1BPNFFYU2wwaE40ZlNDR1RYenFfd3VWQ0gwVkZTRy1tOEZ6R1dDZjhkbnlrSENhY1d6QVE2SEVZV3Rja21sTy1iVlFUcTc1VFpPRXV5dVFwRzUzYjVha253OTZ5ZnprNHhmaW5hekIzM1NqdEotRjhRYjNzXzlUbjZMNmpZMmZBWHVrNEhjbTFiRjhWZnVCNjVfY1hZVWZvTURWcUN0ajdNQWFRNjJKbWpieDJ5VnJTMlFsRW95UFpCTEZocmxFemNYa2NsWE4zVS12MUtVUkpRWG1jTkJ6YU40NkprZ1RxSGxkYlV5V0c0VGR5REFwaGRUVlZXd2NFZ1pZZ19vcUp5ZVNQTTBMSEpCNVptR1JKVlVEVFA2Z2I3WjZ2RVpySFF4NThHa0llaUFGTG9CLWJPZmZtY1M5TUw1eUt5NjRBOEdGbjFsZHNHUVFtQ1NxWjhzVVI4ejZIMlNUNko4ckxxR0xhUWc?oc=5"
-    },
-    {
-      "id": "1166209a",
-      "title": "对话｜哈利波特爱上“女版马尔福”， AI 短片海外走红，创作者回应侵权质疑 - 紫牛新闻",
-      "date": "2026-11-28",
-      "category": "综合资讯",
-      "summary": "对话｜哈利波特爱上“女版马尔福”， AI 短片海外走红，创作者回应侵权质疑",
-      "content": "对话｜哈利波特爱上“女版马尔福”， AI 短片海外走红，创作者回应侵权质疑",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTzJfRll5dkRYcHdrOWNpWGx4RXFxdWg1UWlaSWgtUzg0NUl1ZUR0TzdmNHR4bHZRUW1YbGt4M2phMWZrMGVCWHBmM21ycFVNZDNrU2xHMThROGxwaFdXMWFCUmhCdkJQ?oc=5"
     },
     {
       "id": "231507ed",
@@ -381,26 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rdTUwdGc4eWtFNTFrWjJpb0JQeTl1VGt0VU9BVktEQk9nNTVBWjg5WmlKWUFDZm5jeERidnNpcGRLQkEyUXAzcnNpS3ctTnRXY2kyYmpKNGtxTDR5dFp4Mm1VSQ?oc=5"
-    },
-    {
-      "id": "8f490cb4",
-      "title": "哈利·波特和女版马尔福谈恋爱？国内中专生AI爆改走红海外｜AI星纪元 - 新浪新闻",
-      "date": "2026-11-27",
-      "category": "影视动态",
-      "summary": "哈利·波特和女版马尔福谈恋爱？国内中专生AI爆改走红海外｜AI星纪元",
-      "content": "哈利·波特和女版马尔福谈恋爱？国内中专生AI爆改走红海外｜AI星纪元",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KdkRaZ3poSzV3NnozdVprWHFIb1pyME9xcUprU1J5cGNURllManZERW00S3p2YWJPMVJQVmlTYW9IT1FQWVBvTmgtYlZ0cm11NTNmWDhtUWl4dVRtLWhNXzd6cS04eWdmcUlSVU9VVzlXTVo3?oc=5"
     }
   ]
 }
