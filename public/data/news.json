@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-04T22:13:59.967Z",
+  "lastUpdated": "2026-12-05T05:00:14.885Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "472c52e7",
+      "title": "剧版哈利波特还有原创角色啊？（不要搞什么办公室政治的故事线！！ ​ - 新浪网",
+      "date": "2026-12-05",
+      "category": "综合资讯",
+      "summary": "剧版哈利波特还有原创角色啊？（不要搞什么办公室政治的故事线！！ ​",
+      "content": "剧版哈利波特还有原创角色啊？（不要搞什么办公室政治的故事线！！ ​",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04ZExjMHlNYlo2X1phYzJ6a0ZKaEp6cGFHS0VyWjc3dGtPT292X2RoT0JRVjVYRkEwWmI3bTAxTHFJR1l4dHl5OWZkWVA2SzRCMS1OcG02YWhJY2lJZmI4VmI3VQ?oc=5"
+    },
     {
       "id": "4d38dcdf",
       "title": "这些父母是《哈利·波特》狂热粉，却让孩子尴尬不已 - 华尔街日报中文网",
@@ -41,26 +61,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hX1lKY1ZJcDE3QkoySXM1QXRwekZhMEd4M1NJWk12aXducmtFbjNyb0JTSVlsYmRGRVlfclljb2NUNE5odV9yUFlQdy1QS1pObi1uVGd0cUU?oc=5"
-    },
-    {
-      "id": "32353208",
-      "title": "新浪网· - 新浪网",
-      "date": "2026-12-04",
-      "category": "综合资讯",
-      "summary": "新浪网·",
-      "content": "新浪网·",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rUlFSam9fcVZjTWt2NHBtdjN0dS01by1FVWo3dHM1bmZQMElYbDM5amJnUGNjM2Q3NjFtQ3UyN1doTmdkNlY0YTdocUxHaHRVa205bzNwdmw1bmdZZFEwcWNyUQ?oc=5"
     },
     {
       "id": "611a0371",
@@ -103,6 +103,46 @@
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OR3JmVGFjdElKUDYtdERMb0JzZXlyTzZlSGpmMzEwTHFVVjE0dDgxY3FqTC1RaFFzWTVUSUZOQ1c1UWktT01DcmdnaWlZVnVHekluZkVXaHVDM2hMcHFjYnRERQ?oc=5"
     },
     {
+      "id": "32353208",
+      "title": "新浪网· - 新浪网",
+      "date": "2026-12-04",
+      "category": "综合资讯",
+      "summary": "新浪网·",
+      "content": "新浪网·",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rUlFSam9fcVZjTWt2NHBtdjN0dS01by1FVWo3dHM1bmZQMElYbDM5amJnUGNjM2Q3NjFtQ3UyN1doTmdkNlY0YTdocUxHaHRVa205bzNwdmw1bmdZZFEwcWNyUQ?oc=5"
+    },
+    {
+      "id": "d6a5394a",
+      "title": "HBO剧版哈利·波特2026年圣诞首播，首季共八集 - 新浪网",
+      "date": "2026-12-04",
+      "category": "影视动态",
+      "summary": "HBO剧版哈利·波特2026年圣诞首播，首季共八集",
+      "content": "HBO剧版哈利·波特2026年圣诞首播，首季共八集",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQW1CTGFlYjJGS1drQjk0emU5Tm9IMms4N3hnanJkOWxFMnlaZldNODNESHBmT001WVZ2ZmJHOHAybkFLTTZnODRSX0JQTWxDYjh0ZUZ0Y0tZbS1pTWl1Q01DWGRENU8zTUYtSF9tWm8?oc=5"
+    },
+    {
       "id": "3d3a08b8",
       "title": "当你觉得他哈利波特一二部已经够帅了时： ​ - 新浪网",
       "date": "2026-12-04",
@@ -123,26 +163,6 @@
       "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2SnloYWxOdUU0VHN0X2F3bjBWZW9YSElBUVJjdFlzM0ZKLVdCWE9BWXdMd2Y1emRIMzNUMUJwcVVLX0twTGcxUXZHVGQtamwxWTlpaTNtZWhmaGN1Zk9keEtoc3NOQ3lOQlEyR2NTQ21GaU0?oc=5"
     },
     {
-      "id": "3e448a88",
-      "title": "“哈利波特 魔法世界永不落幕” 哈利波特‖罗恩‖赫敏‖马尔福 - 新浪网",
-      "date": "2026-12-04",
-      "category": "综合资讯",
-      "summary": "“哈利波特 魔法世界永不落幕” 哈利波特‖罗恩‖赫敏‖马尔福",
-      "content": "“哈利波特 魔法世界永不落幕” 哈利波特‖罗恩‖赫敏‖马尔福",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PdlNMZldTRHRnSHJQaGtQUzh6Y1dzb2QtYUhMNTdMUjZ4dm50UmZNUXczaUdUS2MwMnJ0NjhRWUJSMXdid0MydHFNMXJLcVF2RHpKOGpoeEVLVVVjTnVibWttdm05LVhFMWJJRGw1cV9sR2M?oc=5"
-    },
-    {
       "id": "db1efa3e",
       "title": "路拔格连宣布参与《哈利波特》舞台剧再演荣恩造型曝光｜即时新闻｜缤FUN星网｜on.cc东网 - on.cc東網",
       "date": "2026-12-04",
@@ -161,6 +181,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEhaOTdJZ2FfNjdyNnZEek44N3RRSWcwc3Q1OUZGaFhIN0lPY2tCVUZPd1NXN0lkbHhINUpNQXYwZFllbk94dDZpaVp0S2lTT3pQX2Y2NmRoYXJjeFNHUGJTQnlqZ2I2T3dfeEtmVnRWWTh2UmN6eE8tYzh6QUhWYkhSb2pZUEZsZHUxa3JLQjhsTkxXd0p2MGFrcw?oc=5"
+    },
+    {
+      "id": "3e448a88",
+      "title": "“哈利波特 魔法世界永不落幕” 哈利波特‖罗恩‖赫敏‖马尔福 - 新浪网",
+      "date": "2026-12-04",
+      "category": "综合资讯",
+      "summary": "“哈利波特 魔法世界永不落幕” 哈利波特‖罗恩‖赫敏‖马尔福",
+      "content": "“哈利波特 魔法世界永不落幕” 哈利波特‖罗恩‖赫敏‖马尔福",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PdlNMZldTRHRnSHJQaGtQUzh6Y1dzb2QtYUhMNTdMUjZ4dm50UmZNUXczaUdUS2MwMnJ0NjhRWUJSMXdid0MydHFNMXJLcVF2RHpKOGpoeEVLVVVjTnVibWttdm05LVhFMWJJRGw1cV9sR2M?oc=5"
     },
     {
       "id": "f3c4f987",
@@ -361,46 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBueVFsSWVuY1BHSGoyc2NOY2x0RlFxMjRidl9rQnkwZEF2SElQM1BNNEhRN0xXeW9rbFJxUlRVdk1UVVZKN1N1NFIweXpaOHVDUzBMX2hWc3lvbHRGNFdibURSajhtUHVLVUpv?oc=5"
-    },
-    {
-      "id": "fd3daeea",
-      "title": "Insta360推出X6哈利波特版全景相机 可用咒语语音控制拍摄 - www.itsdw.cn",
-      "date": "2026-12-03",
-      "category": "影视动态",
-      "summary": "Insta360推出X6哈利波特版全景相机 可用咒语语音控制拍摄",
-      "content": "Insta360推出X6哈利波特版全景相机 可用咒语语音控制拍摄",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xdXFtbkdiMjBEQlpuSVBKZDRjZjZBcFZxcER4RXl6bGZ4VnZsYmdydTZna3g2a2x2NjhsSzV1SnY2M0ZETER3eDlhUFg?oc=5"
-    },
-    {
-      "id": "3abc463d",
-      "title": "《哈利·波特》演员汉娜·钦将在BBC剧集《屠龙者》中饰演蒂娜·布朗 - Mezha.net",
-      "date": "2026-12-03",
-      "category": "影视动态",
-      "summary": "《哈利·波特》演员汉娜·钦将在BBC剧集《屠龙者》中饰演蒂娜·布朗",
-      "content": "《哈利·波特》演员汉娜·钦将在BBC剧集《屠龙者》中饰演蒂娜·布朗",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlZodm9GN05Yd29SZ2xUbm1qTG91MUpkZldBcmoyM2ttbzZjY240WjFkWWFkUURtNk45enV1eTRuVlZ1V2xJMlEyTnotUmFvX2FnQTJnV0VGVWw4T0kxZ2ZwMUlVeWY5WWxFOXVJVC14d0dYQkZEc1Z1alFLRURTV25OdXE5M1dtbWpTbTJvT3NjT1FVcjRJ?oc=5"
     }
   ]
 }
