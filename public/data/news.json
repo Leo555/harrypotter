@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-17T12:00:40.979Z",
+  "lastUpdated": "2026-12-17T19:27:04.171Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "11228fbd",
+      "title": "霍格沃茨大门再度开启，剧版《哈利·波特与魔法石》举办首映礼 - ThePaper.cn",
+      "date": "2026-12-17",
+      "category": "综合资讯",
+      "summary": "霍格沃茨大门再度开启，剧版《哈利·波特与魔法石》举办首映礼",
+      "content": "霍格沃茨大门再度开启，剧版《哈利·波特与魔法石》举办首映礼",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwaGhDd3k2cEd1cWktNUF5dy1pUUh5THlZRVdGa3FxMmMwN2JDWmdtLU43ZkxsQllIdjV6bWlDY2RBNjVQSlg2ZkY2ZUlIYkRKLVFRWkpqNzB6cnAzbU1ydA?oc=5"
+    },
     {
       "id": "17b5fdc8",
       "title": "准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！ - vibes by 8world",
@@ -21,26 +41,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDlIYlRubTBpaXozR2VGNjl4aDlRTWx2Q1pNTDBFQnNhYmN3UWloTHk0VGlfM2pEOEliWVMtbjN3dVdfUUllc0pTWk9uNzVxOGtuZlg1djZIeFlkaDM2SUtFQm5fd2o1bzZqWGo4d19kS09mMzdjYzh5MFpSRHprdWF4SHY3bVhqdnc1YVJSNXdBYUNRNDc4QlJlWQ?oc=5"
-    },
-    {
-      "id": "847f2c8a",
-      "title": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相 - ThePaper.cn",
-      "date": "2026-12-17",
-      "category": "综合资讯",
-      "summary": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
-      "content": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tODkzWno5UTlWekdObEpYVzV4SXN1ZjhVSnFuRDBmTmRFb0JlQ1pxTjZkVnozMEpiQU5HbzVGZnpaenVpN3Bob3pxajk5eGtITUV4WUxoVUtzNlpNRFlvcw?oc=5"
     },
     {
       "id": "0d9861de",
@@ -63,13 +63,13 @@
       "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySlFhalRBRVN0VDhyTDlnWEMzYTZra2ZsdlloVm9faHBfbkR3QXE5ck02NTB3cWg0Y1lwWmVodE12emUzTjVGOE1BRG5kNTVvSXcyaHhSUF8?oc=5"
     },
     {
-      "id": "60949925",
-      "title": "视频 | 《哈利波特》剧版圣诞节开播“皮皮鬼”首度曝光| 娱乐 | 2026-12-17 - 光明日报",
+      "id": "847f2c8a",
+      "title": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相 - ThePaper.cn",
       "date": "2026-12-17",
-      "category": "影视动态",
-      "summary": "视频 | 《哈利波特》剧版圣诞节开播“皮皮鬼”首度曝光| 娱乐 | 2026-12-17",
-      "content": "视频 | 《哈利波特》剧版圣诞节开播“皮皮鬼”首度曝光| 娱乐 | 2026-12-17",
-      "image": "📺",
+      "category": "综合资讯",
+      "summary": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
+      "content": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
+      "image": "📰",
       "relatedLinks": [
         {
           "label": "📚 原著百科",
@@ -80,27 +80,7 @@
           "path": "/characters"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPa3MtZk9GTmhKQi1CQ0p2QVhlSk02LUJCSGp0TTNQaFp3U2dLOUUza2M0TTJDWkw1T1ZTSnpBdmhld1VjMUcxY09oZWRQenFWblpSbEdjby1VbFY3cDBsSTlUTndNQURjRW9lZFdkVnpXX2tMd2FBMnFtQTRVVk4tVllZU3VQZWJycC1pei1kZXFDbzRpVURsYmxJSjFSUnJwb2ZhWmNkVzlHYk1EdmdGVWZZRmJXQ180cG1TemJ2X19wYkFLb0pvR1FxZzNmek9Xa2dtR1dFOE93VHk1Z2Vncll0YVJCUWg3UERhTV9EX3kyRlphdlp4by1MSmFSUTJNbWRidTlueEdHcXZKQ2JqeS0wUFlYejBhZXpuaFBTTUdtWnd3?oc=5"
-    },
-    {
-      "id": "6786ebd1",
-      "title": "【追剧研究所】HBO影集《哈利波特：神秘的魔法石》 圣诞节开播 - 马来西亚东方日报",
-      "date": "2026-12-17",
-      "category": "影视动态",
-      "summary": "【追剧研究所】HBO影集《哈利波特：神秘的魔法石》 圣诞节开播",
-      "content": "【追剧研究所】HBO影集《哈利波特：神秘的魔法石》 圣诞节开播",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cUxtMnVKWHFKSTBWRzl3WmlIRVN3RFkyci0zMUM1VnFDMllmMU1WTWJER09lRWpFamEybTVoMElZT2VNRzhSTEpURTltVFZVWmQtQm9SMEZiSVJObDNIbHE1RjY0MF9XNlZZTUZQQ2t2QmZVRUpSSw?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tODkzWno5UTlWekdObEpYVzV4SXN1ZjhVSnFuRDBmTmRFb0JlQ1pxTjZkVnozMEpiQU5HbzVGZnpaenVpN3Bob3pxajk5eGtITUV4WUxoVUtzNlpNRFlvcw?oc=5"
     },
     {
       "id": "08b9f62c",
@@ -163,6 +143,26 @@
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QSmxpWC0zVnhieFA0X0JhMUxyZmVpenZmZ18tN1ByQ2pEV0NQcXgzM3FTSmNDUWVzbms5dk83UWM5OFNwWklqSVlGTkVPM3NjOHZ4WFhhVDNYVWtmQk1vNkQyRQ?oc=5"
     },
     {
+      "id": "83a2a64f",
+      "title": "三百个孩子片场建学校，这份霍格沃茨毕业回忆太暖了|哈利波特|霍格沃茨_新浪新闻 - 手机新浪网",
+      "date": "2026-12-17",
+      "category": "影视动态",
+      "summary": "三百个孩子片场建学校，这份霍格沃茨毕业回忆太暖了|哈利波特|霍格沃茨_新浪新闻",
+      "content": "三百个孩子片场建学校，这份霍格沃茨毕业回忆太暖了|哈利波特|霍格沃茨_新浪新闻",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tcnRBNVluVU5XVTlGN0UwcGVDSVh2MVh1WXIzTW5mS05yOTIyUVlGcFUyUkJ6SzZVWGVQVzdnaWZxSkFnVkdEMjh6NFdPWTV4ZUM2RlZySnQ0VEpDdF80UjdHdw?oc=5"
+    },
+    {
       "id": "08437c5e",
       "title": "#徐志胜从没说过他不是哈利波特#看完这段原著描写瞬间代入，这不就是徐志胜本胜吗，只能说网友的联想能力真的太强啦 - 手机新浪网",
       "date": "2026-12-17",
@@ -181,6 +181,66 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HNzJkcU1yTXNZZXdxTnhfTW1IdmpTQmlkQ0VBei1iX2w2R2pwam9kcmJNWFIwcEZiMTVEdmFSWlRSWERhNDZlTzdGN3l4QnVnemE1ZGVNUlQtb0NlZHB5Z3NZZw?oc=5"
+    },
+    {
+      "id": "d1ac2dcc",
+      "title": "这也太哈罗日常了[捂嘴哭] ​ - 手机新浪网",
+      "date": "2026-12-17",
+      "category": "综合资讯",
+      "summary": "这也太哈罗日常了[捂嘴哭] ​",
+      "content": "这也太哈罗日常了[捂嘴哭] ​",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95SGdETkZOZGFfb0JXZWRNYU4yeFJJeWtkUVhkd09rb0VMUTU5VlJqOFcxNjNXNjZBWTNFYWpKRjZqU1dXMDF4Rld4cFBadk9RWlcyZW5IVGhNYW95dXZYZlFzbw?oc=5"
+    },
+    {
+      "id": "730f06b1",
+      "title": "剧集《哈利波特》伦敦首映 曾反跨性别罗琳缺席 仍遭示威者踩场 - 星島頭條",
+      "date": "2026-12-17",
+      "category": "影视动态",
+      "summary": "剧集《哈利波特》伦敦首映 曾反跨性别罗琳缺席 仍遭示威者踩场",
+      "content": "剧集《哈利波特》伦敦首映 曾反跨性别罗琳缺席 仍遭示威者踩场",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQczFkeDZOU1dYYzJfbS10SW5yZFlPNVBCZHloanlWYlZ5RU54NDFvQW50UVU1X1l3dXU4YVRKWlBxQ2VnZXloVENVTF95c0EzenZlV3o0bWRzQ1BBQlNSZDdkeDVuOFlaV1FlY1F4eTBXQ2hUVDFrek43S2p5SVpBM2llRWhFazhRN0FRcFhzZ0lOVnVIYngtU3lQcDhNMk5NOTJjUGNuYmFHYjlaOGs1blZPN0JieVBPc0xtZXFWcVN2Tjh6MkxEUFUyUUFLNktUMEF4RVo0bUpwXzFKdGtCOThUZzMtWmVRMmprc0l6QmxXOHI5RVlMM0dSV2dJWldFZ1UzS3BXbjdXNE9UZHVTNGxVZTVJRURJZV92R2djdzBqRVhsRVIxZlNUTXk3cS1kSG9xWDRHNlFRSXVmU3M5enNFYUtZVXVUMW1TMGxsblYzM3JrR1V4bTJOWmtLbnlGQlhneDUteHpsTW50UWk2dnVTV3hHM0ZhbWozazB2MHpFeXZ6WnpsZk55ck13XzdXWDU5ei03MWpDMlJCV2RPUWwzcmdQNkdISmZma2o3czE2Q1RMbU9Z?oc=5"
+    },
+    {
+      "id": "5f526bac",
+      "title": "三百多个小演员在片场建了所真学校，小时候做梦都会笑醒|哈利波特|小演员|真学校_新浪新闻 - 手机新浪网",
+      "date": "2026-12-17",
+      "category": "综合资讯",
+      "summary": "三百多个小演员在片场建了所真学校，小时候做梦都会笑醒|哈利波特|小演员|真学校_新浪新闻",
+      "content": "三百多个小演员在片场建了所真学校，小时候做梦都会笑醒|哈利波特|小演员|真学校_新浪新闻",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMa3ZKZUN0V0gwM19Tam50cjQ2ODRBS2hLRXNwVmF4U2NENUU3MURlVTEzRjBtMkFmb244Y1FoRUVzTklOSl9BWjBqeExyOHc5UXdyeGZYemphb0NyNkl5RG1wbw?oc=5"
     },
     {
       "id": "f0776d4d",
@@ -243,6 +303,26 @@
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fOG5tTmpxWnljZmhvZjc2VWc1UUd1alRFZk9sSnp2S0QtaXZ6cVB4djZ1dUdsTmpjQ2kxRTgzLVY1Mk5YcXdra1FfX0xydFQxZ2E2UE13V0tlTHM5R0lVVUdfaw?oc=5"
     },
     {
+      "id": "6786ebd1",
+      "title": "【追剧研究所】HBO影集《哈利波特：神秘的魔法石》 圣诞节开播 - 马来西亚东方日报",
+      "date": "2026-12-17",
+      "category": "影视动态",
+      "summary": "【追剧研究所】HBO影集《哈利波特：神秘的魔法石》 圣诞节开播",
+      "content": "【追剧研究所】HBO影集《哈利波特：神秘的魔法石》 圣诞节开播",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cUxtMnVKWHFKSTBWRzl3WmlIRVN3RFkyci0zMUM1VnFDMllmMU1WTWJER09lRWpFamEybTVoMElZT2VNRzhSTEpURTltVFZVWmQtQm9SMEZiSVJObDNIbHE1RjY0MF9XNlZZTUZQQ2t2QmZVRUpSSw?oc=5"
+    },
+    {
       "id": "47e95a6d",
       "title": "哈利·波特：备受期待的HBO剧集《哈利·波特》首支预告片已经发布，霍格沃茨将于2026年圣诞节回归。 - L'Unione Sarda",
       "date": "2026-12-17",
@@ -303,32 +383,12 @@
       "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FZjhxRGViS1JFYVlKRUdWNDFCazh1Z1AwTG9DWEd0WjNMbDBOT3lJOW5LdVRobUJqRjB6eVVEd05wXzFOTGVsZkxuQzRKMkE4aDZRZGVBbzQ1WHdoQUZZWFBvc1N4WmtPbzcwazduNzRSaWF5WGhCNw?oc=5"
     },
     {
-      "id": "9cc9f5e9",
-      "title": "影石Insta360 X6哈利·波特联名限定版上市：带专属界面和动画支持语音咒语操控 - 凤凰网",
-      "date": "2026-12-17",
-      "category": "周边商品",
-      "summary": "影石Insta360 X6哈利·波特联名限定版上市：带专属界面和动画支持语音咒语操控",
-      "content": "影石Insta360 X6哈利·波特联名限定版上市：带专属界面和动画支持语音咒语操控",
-      "image": "🛍️",
-      "relatedLinks": [
-        {
-          "label": "⚗️ 魔法物品",
-          "path": "/world/items"
-        },
-        {
-          "label": "🐉 魔法生物",
-          "path": "/world/creatures"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZUEFOMUNDVXA1WElUbTItNVpCaVI2aVFmZUExTHVPaktleDgybXNXT2FuVHJJRGswODRkdEYzR0hkZDVucGVzcg?oc=5"
-    },
-    {
-      "id": "e95edfba",
-      "title": "坏了，小时候看错版本了 霍格沃茨 | 沈腾 | 邓布利多 | 哈利波特 - 新浪网",
+      "id": "3b2b59a9",
+      "title": "BDNS“文老师”发布新视频：38分钟速览《哈利·波特》全系列世界观 - www.famtimes.co.kr",
       "date": "2026-12-17",
       "category": "影视动态",
-      "summary": "坏了，小时候看错版本了 霍格沃茨 | 沈腾 | 邓布利多 | 哈利波特",
-      "content": "坏了，小时候看错版本了 霍格沃茨 | 沈腾 | 邓布利多 | 哈利波特",
+      "summary": "BDNS“文老师”发布新视频：38分钟速览《哈利·波特》全系列世界观",
+      "content": "BDNS“文老师”发布新视频：38分钟速览《哈利·波特》全系列世界观",
       "image": "📺",
       "relatedLinks": [
         {
@@ -340,67 +400,7 @@
           "path": "/characters"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MEtyWVRzOFhya3VhNGRDckZ0NTkyZzJKRnc5dGxrWnRmUFZ4aDRyMFh2REJOb2dMLUUxdVVCRDJGQ3I3eGdVZk1Ha3Zzc1hPemxIMVhRb2IzSV9lZDZORlJWUHBoNmNxS3dPdXc5aXpDOGM?oc=5"
-    },
-    {
-      "id": "c0d6e368",
-      "title": "剧版《哈利·波特》举行首映礼，哈利、罗恩、赫敏铁三角同框亮相，该剧将于圣诞节上线，为腾讯视频在中国大陆地区独家引进 - Sohu",
-      "date": "2026-12-17",
-      "category": "影视动态",
-      "summary": "剧版《哈利·波特》举行首映礼，哈利、罗恩、赫敏铁三角同框亮相，该剧将于圣诞节上线，为腾讯视频在中国大陆地区独家引进",
-      "content": "剧版《哈利·波特》举行首映礼，哈利、罗恩、赫敏铁三角同框亮相，该剧将于圣诞节上线，为腾讯视频在中国大陆地区独家引进",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWZTdXM4TVE3MmRqbmItU1BtLXB4LTdhNk80Y1JDWGxUT1JqRk1FZ2VNNzZwc0ZfVVlCY1ZpSzQ4RDFkeVlHZ1FDOE1lblptN0NCN1dWVjFHSnJFZU53QVNnT1pDelo4aXk1UGg2UjN5VFVJcU1QWEp0ZDRaT2gtaGFJM1dVRFh0alY4dg?oc=5"
-    },
-    {
-      "id": "253aa212",
-      "title": "《哈利波特》新剧闭门首映跨性别示威者照踩场｜即时新闻｜缤FUN星网｜on.cc东网 - on.cc東網",
-      "date": "2026-12-17",
-      "category": "影视动态",
-      "summary": "《哈利波特》新剧闭门首映跨性别示威者照踩场｜即时新闻｜缤FUN星网｜on.cc东网",
-      "content": "《哈利波特》新剧闭门首映跨性别示威者照踩场｜即时新闻｜缤FUN星网｜on.cc东网",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWlGSldBSy1odTV5OE1rRlpwVzlPcnRYSWQ2RmdLLVpDT0c4R0E2aFYyM3dQOUZJLWpXWGRWVjZOclFWQVY5YnRnamIwVDd2OEthb2dsSmR5LTlXdkRsclpQajFUU0lCWkpTQmkta1RBajNWYUF3Z21HTUw2cTQxS2V4OEVrV0pKdW1iZnVDRndSZjVlbTlDZXRtMA?oc=5"
-    },
-    {
-      "id": "50bf994c",
-      "title": "剧版《哈利·波特》举行首映礼，哈利、罗恩、赫敏铁三角同框亮相，这个赫敏感觉有点像混血儿，是不是有印度血统？ ​ - 手机新浪网",
-      "date": "2026-12-17",
-      "category": "综合资讯",
-      "summary": "剧版《哈利·波特》举行首映礼，哈利、罗恩、赫敏铁三角同框亮相，这个赫敏感觉有点像混血儿，是不是有印度血统？ ​",
-      "content": "剧版《哈利·波特》举行首映礼，哈利、罗恩、赫敏铁三角同框亮相，这个赫敏感觉有点像混血儿，是不是有印度血统？ ​",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vZzNGdFowS3NQdWUyOHNtNTlQYkxsWXkyNFI5VDVTRTNMWGZ0UVc4Tmh0QS02THh6bVlkb0JhRlprUDJON3dnU3M2bjB6alJKeVFQeHNBSG1LczNPUDJ4ZVdrdw?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaOFdRc0x6dW9mRTZ6U3dMLTN1Q3AyVHpxUU9hSFdtYmtaZF80QlFfOTlpYjNPd2padW1qU2ZLZmV6YmdnWVU2SkF1eDQ0TVZ2VGppWDE0N2hxMVVOSzU4VFZrYmo0U3I4QUgzajBmQkg3UQ?oc=5"
     }
   ]
 }
