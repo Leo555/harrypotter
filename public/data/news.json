@@ -1,14 +1,34 @@
 {
-  "lastUpdated": "2026-12-18T21:24:01.297Z",
+  "lastUpdated": "2026-12-19T02:57:10.344Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
     {
-      "id": "db41a72f",
-      "title": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元 - 新浪网",
+      "id": "22d23015",
+      "title": "对《哈利·波特》的反应 - Vietnam.vn",
+      "date": "2026-12-18",
+      "category": "综合资讯",
+      "summary": "对《哈利·波特》的反应",
+      "content": "对《哈利·波特》的反应",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bXFtUGJmR2NtWjBNc09hajJycHhkSkFyRmQwZzVieVdFN0ZrTjF0N2xVcjBjY3hnVERtNmcwOW9vdXZCc2NNZy00R3pRVHBVd19wNkFuUnVWY3ltMm0yUXJfUGs?oc=5"
+    },
+    {
+      "id": "18ca6006",
+      "title": "用魔法咒语操控相机 影石X6哈利・波特联名款上线 - 新浪网",
       "date": "2026-12-18",
       "category": "周边商品",
-      "summary": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元",
-      "content": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元",
+      "summary": "用魔法咒语操控相机 影石X6哈利・波特联名款上线",
+      "content": "用魔法咒语操控相机 影石X6哈利・波特联名款上线",
       "image": "🛍️",
       "relatedLinks": [
         {
@@ -20,7 +40,7 @@
           "path": "/world/creatures"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5cW51MDZJT2pqcDl0Z1FRSEVDS0JranZZQzNUVjlLU1YwSm14UUczc0RYMVpWcjlQbk9wWDdTMnNwMF9FQ2ltZ3JZUmRmUmdqOHhfYlBReXYzVzBCZm8yMUtRWGlBZHVQaHlxRDUyS0hNUW1DbnRWRnN4QTM2Zw?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSFVGeDBvMS0xYVFvb3p4YUd1SG15M1EzQmw4dFhEZ25fMmpUZDNRNU9PZUFUUGN3bUZ4ZFJEZjlzNFA1N1hTZDlDZU44N2hqbjRPdlB3X055UWhRUmdCYU9aS1FjcHV3ejZ6N1ZkM3JCYjdqSlgtT2RFcGlSLXM?oc=5"
     },
     {
       "id": "7e518f4f",
@@ -63,6 +83,26 @@
       "source": "https://news.google.com/rss/articles/CBMinANBVV95cUxQOUZvSkhQV3I5cVFvQWExaG52MFFNeFBacEF1QVRiTU1fbUdjcmNxeEExdWladXNXNkpJei1RdjRTZkg5Uy1Pc29zZTBXbW95Y2VNcTNGeTlxbWo2THFYSmo1N1ZZX0VUOVRZNUdKY2ktUkxYN3VfdXFkX1lDaDFYMVJmZUY3bXh0LWZTM0I5NExJNEl4LUo5azBMOURjZFloTGIzRC1PZkQyeFFRaTQyZ3V3cGVIclFSSVJfcnFwUUVoSExfUFdVRllfQV9BX0JnMTJXendUQkdBYjk3YmR2MTZOa1ZfNzBkUmk3N0x1djZCV2hzblNTTF9GT3hpVFhVMmp0VEVkSERpOG1RU1hLc0RZam45THVVSko1dWpLQ3VRVXdjdjRGb253QXh6VXZLQUFiXzEzd0NFUHBSdmhxQUNtZG9nTkZOd0gzV080LVVBOXJ6cFBVUm1qMkxhU2V0SDFYOEhBZlpGRUJST1JOUlJweWNwTFZFRWFHMXpBZXRpRjBQMnM1RXd0VG1pNkg2MVZoR2V5bjFoRWV0?oc=5"
     },
     {
+      "id": "db41a72f",
+      "title": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元 - 新浪网",
+      "date": "2026-12-18",
+      "category": "周边商品",
+      "summary": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元",
+      "content": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元",
+      "image": "🛍️",
+      "relatedLinks": [
+        {
+          "label": "⚗️ 魔法物品",
+          "path": "/world/items"
+        },
+        {
+          "label": "🐉 魔法生物",
+          "path": "/world/creatures"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5cW51MDZJT2pqcDl0Z1FRSEVDS0JranZZQzNUVjlLU1YwSm14UUczc0RYMVpWcjlQbk9wWDdTMnNwMF9FQ2ltZ3JZUmRmUmdqOHhfYlBReXYzVzBCZm8yMUtRWGlBZHVQaHlxRDUyS0hNUW1DbnRWRnN4QTM2Zw?oc=5"
+    },
+    {
       "id": "223fd805",
       "title": "新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028 - vibes by 8world",
       "date": "2026-12-18",
@@ -81,26 +121,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckNzRlhaelViaWg1cWhUSTYzczdfTWs4WEM2U2tZOTNIeUc3amF0cFJOM3lVb1VSbkpTQnVCaVdwdTY1WmhaWTlCOG9qeU9hTTMxRDlLdnktWFBHVk1VNHVuVG4zRlVyS2NSU1ZNTHJzTzZ1WTc2Y2JtUWFlQ3FkYVNUMldBa3NkdVFZRXpSOHMxbEtTTS0wVTg3b09xdG9D?oc=5"
-    },
-    {
-      "id": "ce1ff553",
-      "title": "娱乐节目《文明特辑》主持人JAEJAE下周一将带来#剧版哈利波特# 主创团队采访~~~ ​ - 手机新浪网",
-      "date": "2026-12-18",
-      "category": "影视动态",
-      "summary": "娱乐节目《文明特辑》主持人JAEJAE下周一将带来#剧版哈利波特# 主创团队采访~~~ ​",
-      "content": "娱乐节目《文明特辑》主持人JAEJAE下周一将带来#剧版哈利波特# 主创团队采访~~~ ​",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hdmlaMlRUeFdqQ1N0NWV4V0k0TVNEcnNrNVotZzg3VnprY0l5UkQtRzRlOWw1TEROUTJ0R1VtQlY5TGtxSGczTHdacG5lZGNOVTZkb3pNTS1WX05vQW9nZTBJRQ?oc=5"
     },
     {
       "id": "f2706513",
@@ -143,26 +163,6 @@
       "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkU0SFBZX3laemhMM09HNVkxRHVUOFhpU3h4M1Fvb3J4Yk5yUUNEd3NHSnBVQU9HcDFLYUluZ2ljRUMtM3VjaU1xUDZvU3hlSVRvOXBYeXJaVGtBZEM3QzI2RFFEdjF3RVluMVFaUHF3eEZ0U3M2Vzgyd2pSWFpMOA?oc=5"
     },
     {
-      "id": "12d557df",
-      "title": "剧版哈利·波特还原90年代 鲍伊多莉帕顿变巫师 - 新浪网",
-      "date": "2026-12-18",
-      "category": "综合资讯",
-      "summary": "剧版哈利·波特还原90年代 鲍伊多莉帕顿变巫师",
-      "content": "剧版哈利·波特还原90年代 鲍伊多莉帕顿变巫师",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcndwVm41dWNvYWtMQUZtTnRaU3pTZWdEVk5CQjdCeUd3MHVheGthZEZ6V1VjSmp0ME5lekR2M1pEOVBIU1lsUkp6U2VRcjNkZ3ZrbUkwUXAwQTRIZndZdDA1cVo5NFpqa3hETlVtY0Y?oc=5"
-    },
-    {
       "id": "a750609f",
       "title": "HBO《哈利·波特》系列将于25日在Coupang Play独家上线- 阿视亚经济 - 아시아경제",
       "date": "2026-12-18",
@@ -181,6 +181,66 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94dDQ0TWp5VFo5eGFOS1RrZkxfRlUtOUVzQkQxRzFGVjNmVUQwNEV2UVNjZnRseUx3LVFQWkZhZGVjY1ItcmZ5VUszaFdiZjlnLUFwX0c4OHd5V1FQdVlqSzU5cmg?oc=5"
+    },
+    {
+      "id": "23196480",
+      "title": "HBO《哈利·波特》系列计划拍摄十年，圣诞节连播前两集 - www.diarypoint.com",
+      "date": "2026-12-18",
+      "category": "影视动态",
+      "summary": "HBO《哈利·波特》系列计划拍摄十年，圣诞节连播前两集",
+      "content": "HBO《哈利·波特》系列计划拍摄十年，圣诞节连播前两集",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUVQRTBYeVNoN3phc1BPX2IwT3l3ZFpZbU1wOG5nbHhBTFNQNm5SVjlYMHZEZzRJYUY1ajJJNVZFeTB5ZVh1amU5WldPcWtvRFAyeWNWb1JuRzZfRTRBZDhFNDB1VGRHa3pNaGIxU2RrNGFXU0luTDV0QkItRWl6UUZ5bHZqUUFiUGczZE9zNWlEclJYNmR2bHFiRGpzOUZkTWJFeENTVXNiSEFWLU1nNmdjaVJubU03eE1iSXJWd0t6dw?oc=5"
+    },
+    {
+      "id": "ce1ff553",
+      "title": "娱乐节目《文明特辑》主持人JAEJAE下周一将带来#剧版哈利波特# 主创团队采访~~~ ​ - 手机新浪网",
+      "date": "2026-12-18",
+      "category": "影视动态",
+      "summary": "娱乐节目《文明特辑》主持人JAEJAE下周一将带来#剧版哈利波特# 主创团队采访~~~ ​",
+      "content": "娱乐节目《文明特辑》主持人JAEJAE下周一将带来#剧版哈利波特# 主创团队采访~~~ ​",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hdmlaMlRUeFdqQ1N0NWV4V0k0TVNEcnNrNVotZzg3VnprY0l5UkQtRzRlOWw1TEROUTJ0R1VtQlY5TGtxSGczTHdacG5lZGNOVTZkb3pNTS1WX05vQW9nZTBJRQ?oc=5"
+    },
+    {
+      "id": "12d557df",
+      "title": "剧版哈利·波特还原90年代 鲍伊多莉帕顿变巫师 - 新浪网",
+      "date": "2026-12-18",
+      "category": "综合资讯",
+      "summary": "剧版哈利·波特还原90年代 鲍伊多莉帕顿变巫师",
+      "content": "剧版哈利·波特还原90年代 鲍伊多莉帕顿变巫师",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcndwVm41dWNvYWtMQUZtTnRaU3pTZWdEVk5CQjdCeUd3MHVheGthZEZ6V1VjSmp0ME5lekR2M1pEOVBIU1lsUkp6U2VRcjNkZ3ZrbUkwUXAwQTRIZndZdDA1cVo5NFpqa3hETlVtY0Y?oc=5"
     },
     {
       "id": "b09fe47b",
@@ -223,26 +283,6 @@
       "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kQ2RVdGpWTE1qRnYySThGSkJiMGZsOXFtWFNhRzRlU2dsWTVPa0J0VGMyU2U1NV9jQm9FNXJlUS1aVV9rQkJ1ZGM2WTJ1VDRuYmlCWC1xaF9RNUlQV0FsVm91QmllMlliejdWdFY4a195VFRQcE5qeQ?oc=5"
     },
     {
-      "id": "847f2c8a",
-      "title": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相 - ThePaper.cn",
-      "date": "2026-12-17",
-      "category": "综合资讯",
-      "summary": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
-      "content": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tODkzWno5UTlWekdObEpYVzV4SXN1ZjhVSnFuRDBmTmRFb0JlQ1pxTjZkVnozMEpiQU5HbzVGZnpaenVpN3Bob3pxajk5eGtITUV4WUxoVUtzNlpNRFlvcw?oc=5"
-    },
-    {
       "id": "5daead28",
       "title": "感觉我回到了我看HP原著最魔的时候…这现在是我的唯一盼头 - 手机新浪网",
       "date": "2026-12-17",
@@ -263,26 +303,6 @@
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xUFNjSDhDb2VVR2V2YzJGNGpScmd3QzlUbDQ4SlM2VGtYUHlxWV83VWt4MUloT0JncnBmaUlPSjRwRDdBdFZSeEVyZGhpVURmYnlldk9CX2xEQlg4YWF0X0VNSQ?oc=5"
     },
     {
-      "id": "0d9861de",
-      "title": "念咒就能拍照 影石发布X6哈利·波特联名限定版 - 驱动之家",
-      "date": "2026-12-17",
-      "category": "影视动态",
-      "summary": "念咒就能拍照 影石发布X6哈利·波特联名限定版",
-      "content": "念咒就能拍照 影石发布X6哈利·波特联名限定版",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySlFhalRBRVN0VDhyTDlnWEMzYTZra2ZsdlloVm9faHBfbkR3QXE5ck02NTB3cWg0Y1lwWmVodE12emUzTjVGOE1BRG5kNTVvSXcyaHhSUF8?oc=5"
-    },
-    {
       "id": "17b5fdc8",
       "title": "准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！ - vibes by 8world",
       "date": "2026-12-17",
@@ -301,6 +321,46 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDlIYlRubTBpaXozR2VGNjl4aDlRTWx2Q1pNTDBFQnNhYmN3UWloTHk0VGlfM2pEOEliWVMtbjN3dVdfUUllc0pTWk9uNzVxOGtuZlg1djZIeFlkaDM2SUtFQm5fd2o1bzZqWGo4d19kS09mMzdjYzh5MFpSRHprdWF4SHY3bVhqdnc1YVJSNXdBYUNRNDc4QlJlWQ?oc=5"
+    },
+    {
+      "id": "847f2c8a",
+      "title": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相 - ThePaper.cn",
+      "date": "2026-12-17",
+      "category": "综合资讯",
+      "summary": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
+      "content": "剧版《哈利・波特》举办首映礼，新版哈利、罗恩、赫敏集体亮相",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tODkzWno5UTlWekdObEpYVzV4SXN1ZjhVSnFuRDBmTmRFb0JlQ1pxTjZkVnozMEpiQU5HbzVGZnpaenVpN3Bob3pxajk5eGtITUV4WUxoVUtzNlpNRFlvcw?oc=5"
+    },
+    {
+      "id": "0d9861de",
+      "title": "念咒就能拍照 影石发布X6哈利·波特联名限定版 - 驱动之家",
+      "date": "2026-12-17",
+      "category": "影视动态",
+      "summary": "念咒就能拍照 影石发布X6哈利·波特联名限定版",
+      "content": "念咒就能拍照 影石发布X6哈利·波特联名限定版",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySlFhalRBRVN0VDhyTDlnWEMzYTZra2ZsdlloVm9faHBfbkR3QXE5ck02NTB3cWg0Y1lwWmVodE12emUzTjVGOE1BRG5kNTVvSXcyaHhSUF8?oc=5"
     },
     {
       "id": "9ae440ce",
@@ -341,66 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPa3MtZk9GTmhKQi1CQ0p2QVhlSk02LUJCSGp0TTNQaFp3U2dLOUUza2M0TTJDWkw1T1ZTSnpBdmhld1VjMUcxY09oZWRQenFWblpSbEdjby1VbFY3cDBsSTlUTndNQURjRW9lZFdkVnpXX2tMd2FBMnFtQTRVVk4tVllZU3VQZWJycC1pei1kZXFDbzRpVURsYmxJSjFSUnJwb2ZhWmNkVzlHYk1EdmdGVWZZRmJXQ180cG1TemJ2X19wYkFLb0pvR1FxZzNmek9Xa2dtR1dFOE93VHk1Z2Vncll0YVJCUWg3UERhTV9EX3kyRlphdlp4by1MSmFSUTJNbWRidTlueEdHcXZKQ2JqeS0wUFlYejBhZXpuaFBTTUdtWnd3?oc=5"
-    },
-    {
-      "id": "11228fbd",
-      "title": "霍格沃茨大门再度开启，剧版《哈利·波特与魔法石》举办首映礼 - ThePaper.cn",
-      "date": "2026-12-17",
-      "category": "综合资讯",
-      "summary": "霍格沃茨大门再度开启，剧版《哈利·波特与魔法石》举办首映礼",
-      "content": "霍格沃茨大门再度开启，剧版《哈利·波特与魔法石》举办首映礼",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwaGhDd3k2cEd1cWktNUF5dy1pUUh5THlZRVdGa3FxMmMwN2JDWmdtLU43ZkxsQllIdjV6bWlDY2RBNjVQSlg2ZkY2ZUlIYkRKLVFRWkpqNzB6cnAzbU1ydA?oc=5"
-    },
-    {
-      "id": "df20b73f",
-      "title": "剧版《哈利·波特》举行首映礼 新铁三角亮相笑容开怀 - 中华网",
-      "date": "2026-12-17",
-      "category": "综合资讯",
-      "summary": "剧版《哈利·波特》举行首映礼 新铁三角亮相笑容开怀",
-      "content": "剧版《哈利·波特》举行首映礼 新铁三角亮相笑容开怀",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVRFJOX29Zb1NYdVhSRGhiOGxpUGpsalczZndGZE5fLVhrUWZWS0VQYXVrRHBkLWJqQjJOZnZ5Z1hsY0k4ekRWM0tCbjlFQUFUYy1JbTZJc09jY3pwWDhtTjJqV0ozNW5NdGZMS1lDMlQ?oc=5"
-    },
-    {
-      "id": "903db03c",
-      "title": "剧版哈利波特回到梦开始的地方 - 新浪财经_金融信息服务商",
-      "date": "2026-12-17",
-      "category": "综合资讯",
-      "summary": "剧版哈利波特回到梦开始的地方",
-      "content": "剧版哈利波特回到梦开始的地方",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2hWUUJHdW13aTlHaEZmSWMxZGJIdnM3YjItOTdBanVqMmFGeWVLLWk4MHRWTEF3ZEc2ZDhIY0RKd3BySFV5UTB1T2M5R1NzYWV1dGk4LU9COVVBQTltdUlpaVVvMjFOVVlBWUdJbnNsRVQ2TU1sSnExX1liYVVORkVB?oc=5"
     }
   ]
 }
