@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-20T02:42:04.910Z",
+  "lastUpdated": "2026-12-20T08:50:19.022Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "8ce43f21",
+      "title": "2026圣诞片单｜11部年尾必追：《哈利波特》剧集首播、《信号2》 - 香港01",
+      "date": "2026-12-20",
+      "category": "影视动态",
+      "summary": "2026圣诞片单｜11部年尾必追：《哈利波特》剧集首播、《信号2》",
+      "content": "2026圣诞片单｜11部年尾必追：《哈利波特》剧集首播、《信号2》",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbkVIMnFLR2dRTU5BTTczWUJYeXV3OHp2YmpTb1V6Z0dSc1hTRy1RTFE3VnZLSnpJcy1yQXhpOFREZ2NocVNTWTlSLW5yQmtjbk9RbFozV0ttUkdzeHVLOVJGTGNKLXUxYVFCOXh1UzQ3OGtnX3hwdnUzbjVQYmlCM3htU3Fod2VIS29hRmxQSFkwMWVaX0dMaE1vTVVaclUxMlZFSjZDaTZGMm5VZDRZd1pJcm92MVZDaTR2SVkwUUsxQnZyQzdHa1FQOVkyd0JuUXI5RzJrXzhsZjhqSEFYNUtKaXpPRHhuVHZuanBjWUtWcTJrRFJjalg3WWF5TVRkenE1TWxtWG5aQU5PZWZ2MkxHM1ZkWUU3bjNOWldlSGpFSm1Bb29Lcm13VXVYek1wZ2hteFpwekR5RzZGODdLQ1p1R01RRGs2RE1QYXRab2lhaFcxSGd6WjNzRXJVQVk4MXhYUWRKVnZLSDJI?oc=5"
+    },
     {
       "id": "35c45ae8",
       "title": "剧版哈利波特推出官方配套播客，三人主持解锁幕后花絮 - 新浪网",
@@ -83,26 +103,6 @@
       "source": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPbk83YUwzQWhZUlZyOG1sa3FkcFhBSXFPZHJSTU4xVFVvM1VWVGRXMW1XbzFwancwTUxsVUgxZ2ctQ0dhN3l5NFlFaGtZZWM4WlN0RGdmcW5MclRIa3BCY2hpNktxdnl4bVdUeW5pTGZJbmJuMmZwZzJ3U1A1MmRXOTBmdjZZZERCU3BYRFNJT1k0Vl9ROHg2MDhuNThkUDFiWEV0ajRINF9jTTl3Rnl3bmY4RFRva0hVT2Ftd2FIVVlZSlhWNHdDSFU4MHpZSmZidUJPQkd3a2V1SUZqeUwtekpRVkZXYkt6YWNQUUpMcTlud0R3ejY1eDYwSG1jWDU3LWNPeDZxTUMxbDRqcWZmdmRuT09yb196djlrN2w2ZURnNkpjLUdzeWhQdTJCT1dielY4UQ?oc=5"
     },
     {
-      "id": "729ec120",
-      "title": "罗琳出版帝国年收入6370万英镑创纪录 - 新浪网",
-      "date": "2026-12-19",
-      "category": "出版物",
-      "summary": "罗琳出版帝国年收入6370万英镑创纪录",
-      "content": "罗琳出版帝国年收入6370万英镑创纪录",
-      "image": "📚",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "📖 在线阅读",
-          "path": "/reader"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sdzhEVWk2dE4wLTlxOWNYYzhGLWNjMkkwMzlXZWNCUktDajVfeFNvM1hkaVUtMXVhenM4ZndBUnI0cG1qakJyOG1kM0xTX2tEcld0N3lvYk5JRWphTk5MWkhtUTlQQnpvZl9ESE9oRUM2QQ?oc=5"
-    },
-    {
       "id": "05b185b8",
       "title": "哈利·波特迷今冬来济州不可错过的理由【实地探访】 - 매일경제",
       "date": "2026-12-19",
@@ -141,6 +141,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPY3l1bnVTVFZzR1ZrcHJ2aDc5clJ3U1ZQc2lNSmI3dzRKSUJUNEowX19VbnUyUmdzUXBFYUhoeFNYSEs0MGw2WlpBX1duQndKLUYxdzBaYjFpRm5iQ3l0Vm1CQ296OGlhSC0xREpJS3luYzV1Zk1MRlJIdVJkYnM3SVBmUUlZUjJJX2E0czhDbDg1MldBMmZlTk5CYnozQ3NEa0JmWXJlT05xeE1CWk5aNXRpRHQ2cFpCYUVVN3NlX2toNmEtTXlIM29fTmhPTzREakJ2N0JBLXJveTlxOUtHTEwwM1lJVmp5MWplbWRhbkI1ZzUteGZpRkUwS2pWNWxydVQ1T1hpTmRPekFtVG05REt1NExTcXdGMkp6MW5KdllOOXR2ckN6Ym9iLXV2b0RJOXNONnNtM0Y3ZDlSNzZoM2NmRzlOS1ViLVZBQmx4eVZBSVc5T1BaeWhiT2RhQldzT2pKTTdERGFNZEtlNG1OUGsxUGExb1VleDJqaXQxelhPSm1QUVBVNGxoU082QzdOWFljNWZiQm44bFhlT1haSHFFQzNGSzVmWlZ2bk5n?oc=5"
+    },
+    {
+      "id": "729ec120",
+      "title": "罗琳出版帝国年收入6370万英镑创纪录 - 新浪网",
+      "date": "2026-12-19",
+      "category": "出版物",
+      "summary": "罗琳出版帝国年收入6370万英镑创纪录",
+      "content": "罗琳出版帝国年收入6370万英镑创纪录",
+      "image": "📚",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "📖 在线阅读",
+          "path": "/reader"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sdzhEVWk2dE4wLTlxOWNYYzhGLWNjMkkwMzlXZWNCUktDajVfeFNvM1hkaVUtMXVhenM4ZndBUnI0cG1qakJyOG1kM0xTX2tEcld0N3lvYk5JRWphTk5MWkhtUTlQQnpvZl9ESE9oRUM2QQ?oc=5"
     },
     {
       "id": "1b83272b",
@@ -283,26 +303,6 @@
       "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bXFtUGJmR2NtWjBNc09hajJycHhkSkFyRmQwZzVieVdFN0ZrTjF0N2xVcjBjY3hnVERtNmcwOW9vdXZCc2NNZy00R3pRVHBVd19wNkFuUnVWY3ltMm0yUXJfUGs?oc=5"
     },
     {
-      "id": "512c0929",
-      "title": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？ - 香港01",
-      "date": "2026-12-18",
-      "category": "影视动态",
-      "summary": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？",
-      "content": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMinANBVV95cUxQOUZvSkhQV3I5cVFvQWExaG52MFFNeFBacEF1QVRiTU1fbUdjcmNxeEExdWladXNXNkpJei1RdjRTZkg5Uy1Pc29zZTBXbW95Y2VNcTNGeTlxbWo2THFYSmo1N1ZZX0VUOVRZNUdKY2ktUkxYN3VfdXFkX1lDaDFYMVJmZUY3bXh0LWZTM0I5NExJNEl4LUo5azBMOURjZFloTGIzRC1PZkQyeFFRaTQyZ3V3cGVIclFSSVJfcnFwUUVoSExfUFdVRllfQV9BX0JnMTJXendUQkdBYjk3YmR2MTZOa1ZfNzBkUmk3N0x1djZCV2hzblNTTF9GT3hpVFhVMmp0VEVkSERpOG1RU1hLc0RZam45THVVSko1dWpLQ3VRVXdjdjRGb253QXh6VXZLQUFiXzEzd0NFUHBSdmhxQUNtZG9nTkZOd0gzV080LVVBOXJ6cFBVUm1qMkxhU2V0SDFYOEhBZlpGRUJST1JOUlJweWNwTFZFRWFHMXpBZXRpRjBQMnM1RXd0VG1pNkg2MVZoR2V5bjFoRWV0?oc=5"
-    },
-    {
       "id": "7e518f4f",
       "title": "Harry Potter迷尖叫！12月24日平安夜⚡️Desa ParkCity有「无人机表演」！免费入场！ - Rojaklah",
       "date": "2026-12-18",
@@ -321,6 +321,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiZ2V4OTFrMHlrTjlkSVdmSWdLU2ROTDlmR2U1UGZrOG1lSlNvamJrSDE1SVZ4SldoeFFQMHZtTllzUldRTzNHVGFoTW1OMFpQYXhfRWpnQV9iYXpGa0g2VUE5VmFDQ1ktdlZPMjZaRkE2S2tR0gF6QVVfeXFMT2FsTEZkNnhtZDAydGNLNXNqemczWHpVT205VVBvR0cxYTVHcHFUNWtqMmxQUDdRZjhudmJjM3ZTUG1PNnNsR25PM19tX1dqYXd5aXVnTEh5RWRRQlZsdk52WGtoOG84dVNMck9zYnVWVHV4V2xMQzVVcFE?oc=5"
+    },
+    {
+      "id": "512c0929",
+      "title": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？ - 香港01",
+      "date": "2026-12-18",
+      "category": "影视动态",
+      "summary": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？",
+      "content": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMinANBVV95cUxQOUZvSkhQV3I5cVFvQWExaG52MFFNeFBacEF1QVRiTU1fbUdjcmNxeEExdWladXNXNkpJei1RdjRTZkg5Uy1Pc29zZTBXbW95Y2VNcTNGeTlxbWo2THFYSmo1N1ZZX0VUOVRZNUdKY2ktUkxYN3VfdXFkX1lDaDFYMVJmZUY3bXh0LWZTM0I5NExJNEl4LUo5azBMOURjZFloTGIzRC1PZkQyeFFRaTQyZ3V3cGVIclFSSVJfcnFwUUVoSExfUFdVRllfQV9BX0JnMTJXendUQkdBYjk3YmR2MTZOa1ZfNzBkUmk3N0x1djZCV2hzblNTTF9GT3hpVFhVMmp0VEVkSERpOG1RU1hLc0RZam45THVVSko1dWpLQ3VRVXdjdjRGb253QXh6VXZLQUFiXzEzd0NFUHBSdmhxQUNtZG9nTkZOd0gzV080LVVBOXJ6cFBVUm1qMkxhU2V0SDFYOEhBZlpGRUJST1JOUlJweWNwTFZFRWFHMXpBZXRpRjBQMnM1RXd0VG1pNkg2MVZoR2V5bjFoRWV0?oc=5"
     },
     {
       "id": "223fd805",
@@ -381,26 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUVQRTBYeVNoN3phc1BPX2IwT3l3ZFpZbU1wOG5nbHhBTFNQNm5SVjlYMHZEZzRJYUY1ajJJNVZFeTB5ZVh1amU5WldPcWtvRFAyeWNWb1JuRzZfRTRBZDhFNDB1VGRHa3pNaGIxU2RrNGFXU0luTDV0QkItRWl6UUZ5bHZqUUFiUGczZE9zNWlEclJYNmR2bHFiRGpzOUZkTWJFeENTVXNiSEFWLU1nNmdjaVJubU03eE1iSXJWd0t6dw?oc=5"
-    },
-    {
-      "id": "18ca6006",
-      "title": "用魔法咒语操控相机 影石X6哈利・波特联名款上线 - 新浪网",
-      "date": "2026-12-18",
-      "category": "周边商品",
-      "summary": "用魔法咒语操控相机 影石X6哈利・波特联名款上线",
-      "content": "用魔法咒语操控相机 影石X6哈利・波特联名款上线",
-      "image": "🛍️",
-      "relatedLinks": [
-        {
-          "label": "⚗️ 魔法物品",
-          "path": "/world/items"
-        },
-        {
-          "label": "🐉 魔法生物",
-          "path": "/world/creatures"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSFVGeDBvMS0xYVFvb3p4YUd1SG15M1EzQmw4dFhEZ25fMmpUZDNRNU9PZUFUUGN3bUZ4ZFJEZjlzNFA1N1hTZDlDZU44N2hqbjRPdlB3X055UWhRUmdCYU9aS1FjcHV3ejZ6N1ZkM3JCYjdqSlgtT2RFcGlSLXM?oc=5"
     }
   ]
 }
