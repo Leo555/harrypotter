@@ -1,7 +1,47 @@
 {
-  "lastUpdated": "2026-12-20T08:50:19.022Z",
+  "lastUpdated": "2026-12-20T14:56:24.162Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "8074b8dc",
+      "title": "“哈利·波特”读书分享会上，马爱农与小读者共谈“翻译魔法” - 京报网",
+      "date": "2026-12-20",
+      "category": "出版物",
+      "summary": "“哈利·波特”读书分享会上，马爱农与小读者共谈“翻译魔法”",
+      "content": "“哈利·波特”读书分享会上，马爱农与小读者共谈“翻译魔法”",
+      "image": "📚",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "📖 在线阅读",
+          "path": "/reader"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFSWV6NUM2aDJFeHVGTU9KNUJyWEdBN2JJOFhPTFl3ZWNiLUp0anpPcllDX01FQWJqekZTTnR6dWNmSDhsdWpROTRXQVBTR2dOTktGOVhYLW9ZZmtqVFE?oc=5"
+    },
+    {
+      "id": "48b00f76",
+      "title": "如何看待哈利波特二创作者与罗琳割席： ​ - 手机新浪网",
+      "date": "2026-12-20",
+      "category": "影视动态",
+      "summary": "如何看待哈利波特二创作者与罗琳割席： ​",
+      "content": "如何看待哈利波特二创作者与罗琳割席： ​",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50VHlDN0R5NWhaUzBfSmFTWDd5b1Jmci1iSnJLS080LUF0cTVUN0lUZnpGVXYyNllZZ3ZVYk1GWVoxcUZIRzd1dGx6WDl0Zzd2SkRfdUlqYVRjSFMyemtZTFJHUQ?oc=5"
+    },
     {
       "id": "8ce43f21",
       "title": "2026圣诞片单｜11部年尾必追：《哈利波特》剧集首播、《信号2》 - 香港01",
@@ -21,6 +61,46 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPbkVIMnFLR2dRTU5BTTczWUJYeXV3OHp2YmpTb1V6Z0dSc1hTRy1RTFE3VnZLSnpJcy1yQXhpOFREZ2NocVNTWTlSLW5yQmtjbk9RbFozV0ttUkdzeHVLOVJGTGNKLXUxYVFCOXh1UzQ3OGtnX3hwdnUzbjVQYmlCM3htU3Fod2VIS29hRmxQSFkwMWVaX0dMaE1vTVVaclUxMlZFSjZDaTZGMm5VZDRZd1pJcm92MVZDaTR2SVkwUUsxQnZyQzdHa1FQOVkyd0JuUXI5RzJrXzhsZjhqSEFYNUtKaXpPRHhuVHZuanBjWUtWcTJrRFJjalg3WWF5TVRkenE1TWxtWG5aQU5PZWZ2MkxHM1ZkWUU3bjNOWldlSGpFSm1Bb29Lcm13VXVYek1wZ2hteFpwekR5RzZGODdLQ1p1R01RRGs2RE1QYXRab2lhaFcxSGd6WjNzRXJVQVk4MXhYUWRKVnZLSDJI?oc=5"
+    },
+    {
+      "id": "07ab8cc8",
+      "title": "剧版哈利·波特首映礼三小只选魁地奇还是巫师棋 - 新浪网",
+      "date": "2026-12-20",
+      "category": "影视动态",
+      "summary": "剧版哈利·波特首映礼三小只选魁地奇还是巫师棋",
+      "content": "剧版哈利·波特首映礼三小只选魁地奇还是巫师棋",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lZmxjUWloM3hjcVR3em1QaGRwZ3JfY01mNElxckZQTlM4NFhGNWdLa2pkU1hvRzNBVXd0WjNzVEtjenV0MTlPaFhtZFhNTFRJV09uc24xTVBUNjRzc19KNjM4b3ZyM1lQM09BT0VBM3E0dEk?oc=5"
+    },
+    {
+      "id": "f150a715",
+      "title": "HBO剧版《哈利波特》演员亮相！ - 新浪网",
+      "date": "2026-12-20",
+      "category": "影视动态",
+      "summary": "HBO剧版《哈利波特》演员亮相！",
+      "content": "HBO剧版《哈利波特》演员亮相！",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pUmYxTmItaVdsSXpIVkJmdDlZenNlbXhudndfbjY1MzdyYzV2Zi1YR2ppWFBKVnhfVjgyeVBxMDdOVlUtdGNwWWNjRjh1VTNGV3c3Z29mdEw3ZDJxNU4zMjFGMFF4aTRPTXRVX2JGWnM3Tk0?oc=5"
     },
     {
       "id": "35c45ae8",
@@ -61,26 +141,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWnZfdElpYUxlUTdhdkVFay1ZX24tOE9aajN0d1pjZ191NzQ2MVczdkNpV09GMEJHV21QSVB4YmROMVNFNmhFWE94dUlfRnp3WDN3MUhuYjNWV2xjQlhucEJoU3pvZEFyMVVRNzdoal9tdWs?oc=5"
-    },
-    {
-      "id": "10f100ce",
-      "title": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了 - 新浪网",
-      "date": "2026-12-19",
-      "category": "影视动态",
-      "summary": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了",
-      "content": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3dEFGakFEQkhhREtMb1RCNHotSFBkRXpaNjFyX1JzdzFJY2Q5aGtCems5cm42ckN6akhaWHRjUmRMaHVSRTNVMWZ2Y3llRDM4VWZIcG5odTNaX2JNdFI5OEF1VXFtOFVsQTlleWJKNGM?oc=5"
     },
     {
       "id": "45e1b467",
@@ -141,6 +201,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPY3l1bnVTVFZzR1ZrcHJ2aDc5clJ3U1ZQc2lNSmI3dzRKSUJUNEowX19VbnUyUmdzUXBFYUhoeFNYSEs0MGw2WlpBX1duQndKLUYxdzBaYjFpRm5iQ3l0Vm1CQ296OGlhSC0xREpJS3luYzV1Zk1MRlJIdVJkYnM3SVBmUUlZUjJJX2E0czhDbDg1MldBMmZlTk5CYnozQ3NEa0JmWXJlT05xeE1CWk5aNXRpRHQ2cFpCYUVVN3NlX2toNmEtTXlIM29fTmhPTzREakJ2N0JBLXJveTlxOUtHTEwwM1lJVmp5MWplbWRhbkI1ZzUteGZpRkUwS2pWNWxydVQ1T1hpTmRPekFtVG05REt1NExTcXdGMkp6MW5KdllOOXR2ckN6Ym9iLXV2b0RJOXNONnNtM0Y3ZDlSNzZoM2NmRzlOS1ViLVZBQmx4eVZBSVc5T1BaeWhiT2RhQldzT2pKTTdERGFNZEtlNG1OUGsxUGExb1VleDJqaXQxelhPSm1QUVBVNGxoU082QzdOWFljNWZiQm44bFhlT1haSHFFQzNGSzVmWlZ2bk5n?oc=5"
+    },
+    {
+      "id": "10f100ce",
+      "title": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了 - 新浪网",
+      "date": "2026-12-19",
+      "category": "影视动态",
+      "summary": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了",
+      "content": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3dEFGakFEQkhhREtMb1RCNHotSFBkRXpaNjFyX1JzdzFJY2Q5aGtCems5cm42ckN6akhaWHRjUmRMaHVSRTNVMWZ2Y3llRDM4VWZIcG5odTNaX2JNdFI5OEF1VXFtOFVsQTlleWJKNGM?oc=5"
     },
     {
       "id": "729ec120",
@@ -321,86 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiZ2V4OTFrMHlrTjlkSVdmSWdLU2ROTDlmR2U1UGZrOG1lSlNvamJrSDE1SVZ4SldoeFFQMHZtTllzUldRTzNHVGFoTW1OMFpQYXhfRWpnQV9iYXpGa0g2VUE5VmFDQ1ktdlZPMjZaRkE2S2tR0gF6QVVfeXFMT2FsTEZkNnhtZDAydGNLNXNqemczWHpVT205VVBvR0cxYTVHcHFUNWtqMmxQUDdRZjhudmJjM3ZTUG1PNnNsR25PM19tX1dqYXd5aXVnTEh5RWRRQlZsdk52WGtoOG84dVNMck9zYnVWVHV4V2xMQzVVcFE?oc=5"
-    },
-    {
-      "id": "512c0929",
-      "title": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？ - 香港01",
-      "date": "2026-12-18",
-      "category": "影视动态",
-      "summary": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？",
-      "content": "《哈利波特》影剧两版开播对比：新版铁三角石内卜选角谁最还原？",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMinANBVV95cUxQOUZvSkhQV3I5cVFvQWExaG52MFFNeFBacEF1QVRiTU1fbUdjcmNxeEExdWladXNXNkpJei1RdjRTZkg5Uy1Pc29zZTBXbW95Y2VNcTNGeTlxbWo2THFYSmo1N1ZZX0VUOVRZNUdKY2ktUkxYN3VfdXFkX1lDaDFYMVJmZUY3bXh0LWZTM0I5NExJNEl4LUo5azBMOURjZFloTGIzRC1PZkQyeFFRaTQyZ3V3cGVIclFSSVJfcnFwUUVoSExfUFdVRllfQV9BX0JnMTJXendUQkdBYjk3YmR2MTZOa1ZfNzBkUmk3N0x1djZCV2hzblNTTF9GT3hpVFhVMmp0VEVkSERpOG1RU1hLc0RZam45THVVSko1dWpLQ3VRVXdjdjRGb253QXh6VXZLQUFiXzEzd0NFUHBSdmhxQUNtZG9nTkZOd0gzV080LVVBOXJ6cFBVUm1qMkxhU2V0SDFYOEhBZlpGRUJST1JOUlJweWNwTFZFRWFHMXpBZXRpRjBQMnM1RXd0VG1pNkg2MVZoR2V5bjFoRWV0?oc=5"
-    },
-    {
-      "id": "223fd805",
-      "title": "新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028 - vibes by 8world",
-      "date": "2026-12-18",
-      "category": "综合资讯",
-      "summary": "新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028",
-      "content": "新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckNzRlhaelViaWg1cWhUSTYzczdfTWs4WEM2U2tZOTNIeUc3amF0cFJOM3lVb1VSbkpTQnVCaVdwdTY1WmhaWTlCOG9qeU9hTTMxRDlLdnktWFBHVk1VNHVuVG4zRlVyS2NSU1ZNTHJzTzZ1WTc2Y2JtUWFlQ3FkYVNUMldBa3NkdVFZRXpSOHMxbEtTTS0wVTg3b09xdG9D?oc=5"
-    },
-    {
-      "id": "f2706513",
-      "title": "“你依然是我的偶像”，新赫敏想对艾玛说，却没收到回信|艾玛·沃特森|阿拉贝拉|哈利波特|赫敏_新浪新闻 - 手机新浪网",
-      "date": "2026-12-18",
-      "category": "综合资讯",
-      "summary": "“你依然是我的偶像”，新赫敏想对艾玛说，却没收到回信|艾玛·沃特森|阿拉贝拉|哈利波特|赫敏_新浪新闻",
-      "content": "“你依然是我的偶像”，新赫敏想对艾玛说，却没收到回信|艾玛·沃特森|阿拉贝拉|哈利波特|赫敏_新浪新闻",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNZC1tTmY4VWVhRWZMZ2dmcjEwWW1GQWR2YU13bk55a0w2a3Z4ZkNleDR4SS1POWZmMndGcGU0TGRVZGYtd2tORTY2eXBXaVJ1SmllclhhUmIxZmpBU0VGMmxpYw?oc=5"
-    },
-    {
-      "id": "23196480",
-      "title": "HBO《哈利·波特》系列计划拍摄十年，圣诞节连播前两集 - www.diarypoint.com",
-      "date": "2026-12-18",
-      "category": "影视动态",
-      "summary": "HBO《哈利·波特》系列计划拍摄十年，圣诞节连播前两集",
-      "content": "HBO《哈利·波特》系列计划拍摄十年，圣诞节连播前两集",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUVQRTBYeVNoN3phc1BPX2IwT3l3ZFpZbU1wOG5nbHhBTFNQNm5SVjlYMHZEZzRJYUY1ajJJNVZFeTB5ZVh1amU5WldPcWtvRFAyeWNWb1JuRzZfRTRBZDhFNDB1VGRHa3pNaGIxU2RrNGFXU0luTDV0QkItRWl6UUZ5bHZqUUFiUGczZE9zNWlEclJYNmR2bHFiRGpzOUZkTWJFeENTVXNiSEFWLU1nNmdjaVJubU03eE1iSXJWd0t6dw?oc=5"
     }
   ]
 }
