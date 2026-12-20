@@ -1,7 +1,47 @@
 {
-  "lastUpdated": "2026-12-19T23:37:42.242Z",
+  "lastUpdated": "2026-12-20T02:42:04.910Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "35c45ae8",
+      "title": "剧版哈利波特推出官方配套播客，三人主持解锁幕后花絮 - 新浪网",
+      "date": "2026-12-20",
+      "category": "综合资讯",
+      "summary": "剧版哈利波特推出官方配套播客，三人主持解锁幕后花絮",
+      "content": "剧版哈利波特推出官方配套播客，三人主持解锁幕后花絮",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SeTE0a3NHWkZsS180Sm5sM1FHM0ZjVl95UXpwMDZZc1NjZS14UG1yVlBPZV9RMVJBOXV6WkpkUU0zVFhMR1FkZ3lWRFF2bE5kZGplNG5JQ2JCbHNGNmtYcndHMjB5bmg2ZS1pTUhtS2swY3M?oc=5"
+    },
+    {
+      "id": "bd0ecfbc",
+      "title": "12月25日HBO新版哈利波特与刘萧旭追剧盛典同期引期待 - 新浪网",
+      "date": "2026-12-20",
+      "category": "影视动态",
+      "summary": "12月25日HBO新版哈利波特与刘萧旭追剧盛典同期引期待",
+      "content": "12月25日HBO新版哈利波特与刘萧旭追剧盛典同期引期待",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWnZfdElpYUxlUTdhdkVFay1ZX24tOE9aajN0d1pjZ191NzQ2MVczdkNpV09GMEJHV21QSVB4YmROMVNFNmhFWE94dUlfRnp3WDN3MUhuYjNWV2xjQlhucEJoU3pvZEFyMVVRNzdoal9tdWs?oc=5"
+    },
     {
       "id": "10f100ce",
       "title": "圣诞节开播！HBO版《哈利·波特》第一批反馈来了 - 新浪网",
@@ -101,6 +141,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPY3l1bnVTVFZzR1ZrcHJ2aDc5clJ3U1ZQc2lNSmI3dzRKSUJUNEowX19VbnUyUmdzUXBFYUhoeFNYSEs0MGw2WlpBX1duQndKLUYxdzBaYjFpRm5iQ3l0Vm1CQ296OGlhSC0xREpJS3luYzV1Zk1MRlJIdVJkYnM3SVBmUUlZUjJJX2E0czhDbDg1MldBMmZlTk5CYnozQ3NEa0JmWXJlT05xeE1CWk5aNXRpRHQ2cFpCYUVVN3NlX2toNmEtTXlIM29fTmhPTzREakJ2N0JBLXJveTlxOUtHTEwwM1lJVmp5MWplbWRhbkI1ZzUteGZpRkUwS2pWNWxydVQ1T1hpTmRPekFtVG05REt1NExTcXdGMkp6MW5KdllOOXR2ckN6Ym9iLXV2b0RJOXNONnNtM0Y3ZDlSNzZoM2NmRzlOS1ViLVZBQmx4eVZBSVc5T1BaeWhiT2RhQldzT2pKTTdERGFNZEtlNG1OUGsxUGExb1VleDJqaXQxelhPSm1QUVBVNGxoU082QzdOWFljNWZiQm44bFhlT1haSHFFQzNGSzVmWlZ2bk5n?oc=5"
+    },
+    {
+      "id": "1b83272b",
+      "title": "剧版《哈利·波特》在伦敦举行全球首映礼，“哈利”多米尼克·麦克劳克林亮相 - 新浪网",
+      "date": "2026-12-19",
+      "category": "影视动态",
+      "summary": "剧版《哈利·波特》在伦敦举行全球首映礼，“哈利”多米尼克·麦克劳克林亮相",
+      "content": "剧版《哈利·波特》在伦敦举行全球首映礼，“哈利”多米尼克·麦克劳克林亮相",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xWktVOXVSZmZ5UkNQb0d4QmFsejJrUGRVNUF3ZmhQLUJva3pIY1M2V2Q5bThQWUdTc2ZXWVFQdUV3aUEtWjlvMzdONFBvMmp4a1Z1ajVKaG5YbHMtMUVZYUVmRWFrWkxVcTItLXR1NEwxRW8?oc=5"
     },
     {
       "id": "0d500a24",
@@ -341,66 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSFVGeDBvMS0xYVFvb3p4YUd1SG15M1EzQmw4dFhEZ25fMmpUZDNRNU9PZUFUUGN3bUZ4ZFJEZjlzNFA1N1hTZDlDZU44N2hqbjRPdlB3X055UWhRUmdCYU9aS1FjcHV3ejZ6N1ZkM3JCYjdqSlgtT2RFcGlSLXM?oc=5"
-    },
-    {
-      "id": "a750609f",
-      "title": "HBO《哈利·波特》系列将于25日在Coupang Play独家上线- 阿视亚经济 - 아시아경제",
-      "date": "2026-12-18",
-      "category": "影视动态",
-      "summary": "HBO《哈利·波特》系列将于25日在Coupang Play独家上线- 阿视亚经济",
-      "content": "HBO《哈利·波特》系列将于25日在Coupang Play独家上线- 阿视亚经济",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94dDQ0TWp5VFo5eGFOS1RrZkxfRlUtOUVzQkQxRzFGVjNmVUQwNEV2UVNjZnRseUx3LVFQWkZhZGVjY1ItcmZ5VUszaFdiZjlnLUFwX0c4OHd5V1FQdVlqSzU5cmg?oc=5"
-    },
-    {
-      "id": "db41a72f",
-      "title": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元 - 新浪网",
-      "date": "2026-12-18",
-      "category": "周边商品",
-      "summary": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元",
-      "content": "影石Insta360 X6哈利·波特联名限定版开售，售价4999元",
-      "image": "🛍️",
-      "relatedLinks": [
-        {
-          "label": "⚗️ 魔法物品",
-          "path": "/world/items"
-        },
-        {
-          "label": "🐉 魔法生物",
-          "path": "/world/creatures"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5cW51MDZJT2pqcDl0Z1FRSEVDS0JranZZQzNUVjlLU1YwSm14UUczc0RYMVpWcjlQbk9wWDdTMnNwMF9FQ2ltZ3JZUmRmUmdqOHhfYlBReXYzVzBCZm8yMUtRWGlBZHVQaHlxRDUyS0hNUW1DbnRWRnN4QTM2Zw?oc=5"
-    },
-    {
-      "id": "94359833",
-      "title": "念咒语控制拍摄，影石X6哈利·波特联名版在国内上市 - 新浪网",
-      "date": "2026-12-18",
-      "category": "影视动态",
-      "summary": "念咒语控制拍摄，影石X6哈利·波特联名版在国内上市",
-      "content": "念咒语控制拍摄，影石X6哈利·波特联名版在国内上市",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkU0SFBZX3laemhMM09HNVkxRHVUOFhpU3h4M1Fvb3J4Yk5yUUNEd3NHSnBVQU9HcDFLYUluZ2ljRUMtM3VjaU1xUDZvU3hlSVRvOXBYeXJaVGtBZEM3QzI2RFFEdjF3RVluMVFaUHF3eEZ0U3M2Vzgyd2pSWFpMOA?oc=5"
     }
   ]
 }
