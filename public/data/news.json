@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-24T18:00:49.685Z",
+  "lastUpdated": "2026-12-25T00:56:38.010Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
+    {
+      "id": "2fa0863d",
+      "title": "剧版《哈利·波特》今天上映 留住老粉，还是征服流媒体新一代 - 新蓝网",
+      "date": "2026-12-24",
+      "category": "综合资讯",
+      "summary": "剧版《哈利·波特》今天上映 留住老粉，还是征服流媒体新一代",
+      "content": "剧版《哈利·波特》今天上映 留住老粉，还是征服流媒体新一代",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GQS1LN25GbWo5cDZOUWlNTHppN1VmeDNmdU1oVkV0WnlRMG5hazB2SGtJSzR3VnJNMVNITUg2eTZGSGpQN3FBZVlzSjZDY2M?oc=5"
+    },
     {
       "id": "d3a03465",
       "title": "新版《哈利·波特》取景地曝光 英法多地入镜 - 澳洲",
@@ -43,26 +63,6 @@
       "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE54bXFSRGFXeGRfbE0yWkpxRlhKMWtUT2xaSWJSVGpPcEZJQ2YxQklLc2F5RXdmNF9IdFM1cVdjaHY5bEpJRHRlby02aE5sc29fS1o4YXVjTXAtV1B1R1NjTlZseXdHeFM5SjZ5LWhmeXNfdw?oc=5"
     },
     {
-      "id": "32353208",
-      "title": "新浪网· - 新浪网",
-      "date": "2026-12-24",
-      "category": "综合资讯",
-      "summary": "新浪网·",
-      "content": "新浪网·",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVS1UZUYwdy1VZzFUa1F6R0doSHNJaWY5R3FhbGluTHZnWTJORTF0aldNZEVjVVBvdkRHNklaaXBWTDVZQ3NGU21ENGNBM08zTTduWEY5c2Fkd3IxckRlc2J4cw?oc=5"
-    },
-    {
       "id": "976b56d8",
       "title": "圣诞好去处｜深圳K11 ECOAST变身哈利波特主题商场 吃喝玩全都有 - 香港01",
       "date": "2026-12-24",
@@ -83,13 +83,13 @@
       "source": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOZ1pUdEd2RDg5M292YXlXMHJpZEFfSjlUZ2NONVJVNHQwejFDeXljeEhXY2ZnVGZ4ZXJCQXR3RFN5ai1jUXVIcU02QktHc0hfN0xSclRxMk9mOWtMSUZJOG10a1BqTDNqRzRfeDdsdGVINXRaSW43dC01SHZralp4YjN3NkkxV2N6M0xKRXEwQTNaSkg0LThMUHdnNDVGRDNfOTNRNmpPcHdhYUdiZElDaW92VnpjVU1LenEtdEx4dVVHLUR5QmgzZ0RzLWRpMjFyODBUdjBoN3FBNWkwc2pMLU02dk5MdE9UVVNiYXcyTktmWUhlZkVsUU1Hd1E1WFNlYkRDV2pYcVlfMGx1azNvOFVWTGdvU25TUzdVOGdMSThNMFI0b3dIbkFlTzFUbDVERU9HUkpKLXlGcXdidnduZUpSUmpjU0MtWVVZdXlOb0l0dnROX3I2aEJiWWdZczBuVVRPZGxFOWkyRjVIbVZ5X2NpYTJrdVU2dnlvcVdfaW5ub1R4YXc?oc=5"
     },
     {
-      "id": "81847221",
-      "title": "《哈利·波特》系列剧集将在圣诞节回归：HBO 剧集赢得伦敦首映 - L'Unione Sarda",
+      "id": "32353208",
+      "title": "新浪网· - 新浪网",
       "date": "2026-12-24",
-      "category": "影视动态",
-      "summary": "《哈利·波特》系列剧集将在圣诞节回归：HBO 剧集赢得伦敦首映",
-      "content": "《哈利·波特》系列剧集将在圣诞节回归：HBO 剧集赢得伦敦首映",
-      "image": "📺",
+      "category": "综合资讯",
+      "summary": "新浪网·",
+      "content": "新浪网·",
+      "image": "📰",
       "relatedLinks": [
         {
           "label": "📚 原著百科",
@@ -100,7 +100,7 @@
           "path": "/characters"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQeFJUT0hFRUdLWlBXT0djQVdkTVYwdFhpZkU0TU5FNl9zUy1oUmVBN0N6OG1YLWxncGgzdU81cGw0ZUZ6NGNUWGFMbUN4UmZBZTJwXzVlUUxReWdHVUtDT09KU1ZTWjRZdmx3ZDAyVFRjVkZlczZKS3pKZzFFN0haQVc4ai1GdDhHdTlCZmJJMzNXRjZ4OHJvN1h4cjc1Nk5kVEJfVnBuUTF1Y2FRcEF4V1hCVHdWZEhTRXU3Tld6ZUV6enV1SnFQVGNDQmpQRXhnemM5TmNmMGNkdGhpTDM3TGZKUkVxYW5pQVNBcnp4eEgzeGpPanRKS1lKMHAyVG9WMGN6RGxMdUxIZlFwUXZoQnpqNjNwOUY2SU1WdF9yVVBuNUNPZGRaOFYzaUx6WUlKdEZ6cGppVlM0WENzOEwxbi11Q0gtWHhpNm1wYmt5bHVwZnVzaW1tOHFtajlmZ1ZpbmwzVHUtUXUzUmvSAfMCQVVfeXFMTjNPcUowcHU4N2c0eDdETDJZNTZybnNrMkc3bExWYUtZQzhUU2txZXc0SjRnU3NYaDZ4dlNwX0kxZlc0bjB5YUhXdXo0c0RyT2gzcmhHX0hxVU95N3U0VHlFQnpmZTBpYU5MZnUxOVZvWHRlZ3M0WnpIOVRxN09WN2R2UjdYaGFxU3habE90X3Vnd1BfZFdTcUEtRURKR3N1RnhkUUdWTGFvM1g2Yi14R05IangxSmt2RXhvU25mczlBaTFIT1dobXZ4LUxFZ0FDZUU5akJuZ2JXQVJpWDhmOElKdF9jbTBaODRRd3ZfdVRfZjBmZlREdzQtWHRLWm1kVFJKUTVGYXJKVTJLZFVrSDcyZ1NsVUZmWW5PU2l6X3NsRnRfXzExNlcwWlVqRG5iZDVvOUNZOUczRjhLd0tmRDcwNlNJSGZUSEQtZjZkTmhQUTNqR0tITEhYZkhFV0E0MzRXdFNPam9VOU1hYnJTWnVhYms?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVS1UZUYwdy1VZzFUa1F6R0doSHNJaWY5R3FhbGluTHZnWTJORTF0aldNZEVjVVBvdkRHNklaaXBWTDVZQ3NGU21ENGNBM08zTTduWEY5c2Fkd3IxckRlc2J4cw?oc=5"
     },
     {
       "id": "77ed6431",
@@ -143,12 +143,12 @@
       "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85WTBaeGNCcnFCSl9weUgxMGY3Ql85bW8xZFkwMFZMM0drTGxBd2NZWmNCQTlRazRDM1k0aGI4YzFRVzYyMnhPUTZOTVR4Q3lrTEdyWjRIbk42SUF5LWVzYnFGVQ?oc=5"
     },
     {
-      "id": "435fd7f6",
-      "title": "剧版《哈利波特》上线！网友：比黑皮斯内普更炸裂的来了... - yeeyi",
+      "id": "81847221",
+      "title": "《哈利·波特》系列剧集将在圣诞节回归：HBO 剧集赢得伦敦首映 - L'Unione Sarda",
       "date": "2026-12-24",
       "category": "影视动态",
-      "summary": "剧版《哈利波特》上线！网友：比黑皮斯内普更炸裂的来了...",
-      "content": "剧版《哈利波特》上线！网友：比黑皮斯内普更炸裂的来了...",
+      "summary": "《哈利·波特》系列剧集将在圣诞节回归：HBO 剧集赢得伦敦首映",
+      "content": "《哈利·波特》系列剧集将在圣诞节回归：HBO 剧集赢得伦敦首映",
       "image": "📺",
       "relatedLinks": [
         {
@@ -160,7 +160,7 @@
           "path": "/characters"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVS1mQldRbGF6UG5EZE56aDBSTHJPLUxrUVQ5RlMwclV1eFl0ZDAtbzVqa29PTTVfTjhsOUc1U0ZzRHRPeWFzck1FTXVYVmx5RXI2Sl93?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQeFJUT0hFRUdLWlBXT0djQVdkTVYwdFhpZkU0TU5FNl9zUy1oUmVBN0N6OG1YLWxncGgzdU81cGw0ZUZ6NGNUWGFMbUN4UmZBZTJwXzVlUUxReWdHVUtDT09KU1ZTWjRZdmx3ZDAyVFRjVkZlczZKS3pKZzFFN0haQVc4ai1GdDhHdTlCZmJJMzNXRjZ4OHJvN1h4cjc1Nk5kVEJfVnBuUTF1Y2FRcEF4V1hCVHdWZEhTRXU3Tld6ZUV6enV1SnFQVGNDQmpQRXhnemM5TmNmMGNkdGhpTDM3TGZKUkVxYW5pQVNBcnp4eEgzeGpPanRKS1lKMHAyVG9WMGN6RGxMdUxIZlFwUXZoQnpqNjNwOUY2SU1WdF9yVVBuNUNPZGRaOFYzaUx6WUlKdEZ6cGppVlM0WENzOEwxbi11Q0gtWHhpNm1wYmt5bHVwZnVzaW1tOHFtajlmZ1ZpbmwzVHUtUXUzUmvSAfMCQVVfeXFMTjNPcUowcHU4N2c0eDdETDJZNTZybnNrMkc3bExWYUtZQzhUU2txZXc0SjRnU3NYaDZ4dlNwX0kxZlc0bjB5YUhXdXo0c0RyT2gzcmhHX0hxVU95N3U0VHlFQnpmZTBpYU5MZnUxOVZvWHRlZ3M0WnpIOVRxN09WN2R2UjdYaGFxU3habE90X3Vnd1BfZFdTcUEtRURKR3N1RnhkUUdWTGFvM1g2Yi14R05IangxSmt2RXhvU25mczlBaTFIT1dobXZ4LUxFZ0FDZUU5akJuZ2JXQVJpWDhmOElKdF9jbTBaODRRd3ZfdVRfZjBmZlREdzQtWHRLWm1kVFJKUTVGYXJKVTJLZFVrSDcyZ1NsVUZmWW5PU2l6X3NsRnRfXzExNlcwWlVqRG5iZDVvOUNZOUczRjhLd0tmRDcwNlNJSGZUSEQtZjZkTmhQUTNqR0tITEhYZkhFV0E0MzRXdFNPam9VOU1hYnJTWnVhYms?oc=5"
     },
     {
       "id": "c5d5a4b6",
@@ -181,6 +181,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15Q19RMlZJU0h4NEZ4V2VTeTFRVDhIUjdaZ1I5VFk3dkJIOFo5ZGpRX2pHN2hPYTJGOG5JeGRaaVJ2TjMtT0twdEliU3NocV9zS1lrVExZRElMU28wdHVDX05DaWttQkhIZVY4VQ?oc=5"
+    },
+    {
+      "id": "435fd7f6",
+      "title": "剧版《哈利波特》上线！网友：比黑皮斯内普更炸裂的来了... - yeeyi",
+      "date": "2026-12-24",
+      "category": "影视动态",
+      "summary": "剧版《哈利波特》上线！网友：比黑皮斯内普更炸裂的来了...",
+      "content": "剧版《哈利波特》上线！网友：比黑皮斯内普更炸裂的来了...",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVS1mQldRbGF6UG5EZE56aDBSTHJPLUxrUVQ5RlMwclV1eFl0ZDAtbzVqa29PTTVfTjhsOUc1U0ZzRHRPeWFzck1FTXVYVmx5RXI2Sl93?oc=5"
     },
     {
       "id": "4fa12413",
@@ -343,26 +363,6 @@
       "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kSjN0LUZvOUt6Rno2NXRkaUJDQlgtc0RqdkV4eGF3MUd6eDNVLUs5MVhYVmVfVU9EUmxndnJFYVAxNjdpS1ktMkpYZWVOWFFyX3FUbDNXY2JMV3BUZUVybGJJMnlGcmpldE1laU01dVY5Zw?oc=5"
     },
     {
-      "id": "8391fa5d",
-      "title": "《哈利波特：魔法觉醒》停运，玩家：我充了3万，能获得的补偿为0；逾期未领取补偿且未提出异议视为同意 - 21财经",
-      "date": "2026-12-23",
-      "category": "综合资讯",
-      "summary": "《哈利波特：魔法觉醒》停运，玩家：我充了3万，能获得的补偿为0；逾期未领取补偿且未提出异议视为同意",
-      "content": "《哈利波特：魔法觉醒》停运，玩家：我充了3万，能获得的补偿为0；逾期未领取补偿且未提出异议视为同意",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdktJLVg0MzFWY0dXZDRxQW85emFGTkpRUUQ3YTlNUzNLSGJqa0pIMTdOcTd4ZndjY2hpUDZ4TTNMSkFMbmV2aGxmY2NWeWhKTGdodWl2OWFnZEdHOThPd2RVUzF0NDgtRXNBZ2VwQkhFWHNYUTFLcmlQZF9ITFNxZ0xxTW11S0pPbHRoUA?oc=5"
-    },
-    {
       "id": "1577dd6c",
       "title": "黄晸珉、廉晶雅对决哈利·波特……圣诞节OTT大战【杨推理】 - 매일경제",
       "date": "2026-12-23",
@@ -383,13 +383,13 @@
       "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GRlo1WWdjbzBFWnpqTDYtTWZzUnkzaU5wWUF0Uy0yOGNFTUMyNmNjaTdYZjhGU0tiQUROWk9BUDV5dXA2SjJWa1czZTRVRXFGVkU5ZFFR?oc=5"
     },
     {
-      "id": "d9a0722f",
-      "title": "剧版哈利·波特导演邀安雅·泰勒-乔伊出演 - 新浪网",
+      "id": "8391fa5d",
+      "title": "《哈利波特：魔法觉醒》停运，玩家：我充了3万，能获得的补偿为0；逾期未领取补偿且未提出异议视为同意 - 21财经",
       "date": "2026-12-23",
-      "category": "影视动态",
-      "summary": "剧版哈利·波特导演邀安雅·泰勒-乔伊出演",
-      "content": "剧版哈利·波特导演邀安雅·泰勒-乔伊出演",
-      "image": "📺",
+      "category": "综合资讯",
+      "summary": "《哈利波特：魔法觉醒》停运，玩家：我充了3万，能获得的补偿为0；逾期未领取补偿且未提出异议视为同意",
+      "content": "《哈利波特：魔法觉醒》停运，玩家：我充了3万，能获得的补偿为0；逾期未领取补偿且未提出异议视为同意",
+      "image": "📰",
       "relatedLinks": [
         {
           "label": "📚 原著百科",
@@ -400,7 +400,7 @@
           "path": "/characters"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Odnh3NXhHb1lvUmFud214ZVlKQ3ctNEloQ3lDaVEzVzhVVzJGdG02bng2ekx3bld0aF9QcmYtYlVaUDN1dldEdEs3ZTdPY1JwalJDaUQ4cEthNlhLTnpTTHpYV1RFbFNMUTVqQ3BleDg?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdktJLVg0MzFWY0dXZDRxQW85emFGTkpRUUQ3YTlNUzNLSGJqa0pIMTdOcTd4ZndjY2hpUDZ4TTNMSkFMbmV2aGxmY2NWeWhKTGdodWl2OWFnZEdHOThPd2RVUzF0NDgtRXNBZ2VwQkhFWHNYUTFLcmlQZF9ITFNxZ0xxTW11S0pPbHRoUA?oc=5"
     }
   ]
 }
