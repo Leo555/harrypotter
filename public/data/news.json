@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:08:37.132Z",
+  "lastUpdated": "2026-12-29T21:38:48.236Z",
   "source": "Daily Prophet Auto-Update",
   "news": [
     {
@@ -23,26 +23,6 @@
       "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlgtVm1jcVc5QW93Szd4OFRLdjVEVWo5TkNTVFFsd01yMWFNd0J6d0xhWWpZX1dZeVNVdkRKczRLbjJPRE5RZTd5X1diREZpaF9HSXZobnVzeGJOOWVVSklzTEJTZWo3QTFBbUxxNk54dnYxYmk1UTRxX2lfT3FDRXF1bFlqTGlSNFJXT013aw?oc=5"
     },
     {
-      "id": "fa64c741",
-      "title": "剧版《哈利·波特》首播三天观看量4680万破纪录 - 新浪财经",
-      "date": "2026-12-29",
-      "category": "综合资讯",
-      "summary": "剧版《哈利·波特》首播三天观看量4680万破纪录",
-      "content": "剧版《哈利·波特》首播三天观看量4680万破纪录",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUI0c0JYVWRSRXJVN1pPTFdUZzIzeEpQT3Zxd0tMTEg5c0hyRW5EUEp4dE81NEdYaWg1SkxPZDltbjc1M3lPTHloLUttLVhKTGYwczN4OW8xX1NBR2J5djBNRk9OMFc2QWUxX1FMR3VZa3ljT1Y1M1VMUzI0eFpjWVhsaFZNN0txLXE4?oc=5"
-    },
-    {
       "id": "c0024d9a",
       "title": "HBO《哈利·波特》剧集首播三天吸引4700万观众 - 观点网",
       "date": "2026-12-29",
@@ -61,6 +41,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUX01paWwxX2hacEVUelJaUjdzVWRkRWpfRE1JZnAxWkhwbHpXb0h0MDVsT3kwaDFJR24tMGthakZUdm5ON0xLYlVPZ203SF9WdXRCSFd1MFRBUElwZEg2SnNn?oc=5"
+    },
+    {
+      "id": "fa64c741",
+      "title": "剧版《哈利·波特》首播三天观看量4680万破纪录 - 新浪财经",
+      "date": "2026-12-29",
+      "category": "综合资讯",
+      "summary": "剧版《哈利·波特》首播三天观看量4680万破纪录",
+      "content": "剧版《哈利·波特》首播三天观看量4680万破纪录",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUI0c0JYVWRSRXJVN1pPTFdUZzIzeEpQT3Zxd0tMTEg5c0hyRW5EUEp4dE81NEdYaWg1SkxPZDltbjc1M3lPTHloLUttLVhKTGYwczN4OW8xX1NBR2J5djBNRk9OMFc2QWUxX1FMR3VZa3ljT1Y1M1VMUzI0eFpjWVhsaFZNN0txLXE4?oc=5"
     },
     {
       "id": "b95454ce",
@@ -143,12 +143,12 @@
       "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mU0RsclM2MGgxRjhzZW9EekphNGhXN0k5Z1RMdGlaRXJ0cmVZRXdwbEplUEg3YlBtX05fNjlfZERQLTZrY2NVMTJxeTBkZ0hwc0trUmhXc1g1MVRvMFdPaDJYR2FBc0tlbGwtSHVucWN1QQ?oc=5"
     },
     {
-      "id": "28f94d69",
-      "title": "剧版《哈利·波特》开播，再一次走进魔法世界 - 第一财经",
+      "id": "f90b49c0",
+      "title": "剧版《哈利波特》首播创纪录 3天吸引4680万观看 - Newswav",
       "date": "2026-12-29",
       "category": "影视动态",
-      "summary": "剧版《哈利·波特》开播，再一次走进魔法世界",
-      "content": "剧版《哈利·波特》开播，再一次走进魔法世界",
+      "summary": "剧版《哈利波特》首播创纪录 3天吸引4680万观看",
+      "content": "剧版《哈利波特》首播创纪录 3天吸引4680万观看",
       "image": "📺",
       "relatedLinks": [
         {
@@ -160,27 +160,7 @@
           "path": "/characters"
         }
       ],
-      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PdzhzS0p6cFRrb3NHTTVYb2s5c1NsTXVIS3VHcFpDcU1GN1hZbWtLSExHdTQ5SjVHenRJbHpOZnVjVnVjamt3NlFfMEVYdDdsdnNR?oc=5"
-    },
-    {
-      "id": "7c8de1c0",
-      "title": "【剧版《哈利·波特》首集三天吸引 4680 万观众，刷新 HBO 全 - 凤凰网科技",
-      "date": "2026-12-29",
-      "category": "影视动态",
-      "summary": "【剧版《哈利·波特》首集三天吸引 4680 万观众，刷新 HBO 全",
-      "content": "【剧版《哈利·波特》首集三天吸引 4680 万观众，刷新 HBO 全",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15MWY4SXhiUlJvcUs4Skt2dVBURWg4QjBsSl9uSzBCZ3NJSTVnTGZuRWR0TUZBZFY2bVFDYkpGUGxmaXQxWF9TdkZNaWU?oc=5"
+      "source": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPSk83T0IwTE4wYndpVWx6SnppbzZzMDJfM2FyMERiMHFqX2kxbnoyeG5JMGFhVDMtbFZfdlRuc0tiSjNlNURjb2J2WTRRT093MEpWZjRGU1hMUzFrQzl2cWczQlpmbXlPbVFMRXlZUlpkU1hDVU0yamxtcDlPVE5uamJzS3ZrTVpkSEszdUVtRmJ4RGwxLS1jVm1GaUVNRUljZE1WZGRLOURBX3dGQkJWYjdZTWJZRHhEek9ITWhXanEtM0VqTWU3VHZjZnJCZDREekdZZlhvY2xZcmpuYTJ0c1FFNFBpbUhLNENYMDZwY0RYRFYwMk9mVzZBeUNnZU1lZEVubklxbW90VHhDRTFrQy1WZnAxOEJqZ1lhLWZ0RlZRXzktaUVOSVl3?oc=5"
     },
     {
       "id": "3a755a2f",
@@ -203,6 +183,26 @@
       "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2NWNkI2dWhiNl9CeFpfNDk4U3c0bzJCckFabXZVNHBSbHd3VmhFRHhQbWlycXZsUk5rbkRYYmFucnZRUGRDT0NjS2ZFVmo1TXVqTm05bUQ0UThyc1dqTUpLY0RxSndxTGlyaDFnZjU1b1pmQ2tYMzVUU2dScktadncwMEo0NnFhYTRrNWtsMnhHcE94NkJLdzVZUEpld3M?oc=5"
     },
     {
+      "id": "7c8de1c0",
+      "title": "【剧版《哈利·波特》首集三天吸引 4680 万观众，刷新 HBO 全 - 凤凰网科技",
+      "date": "2026-12-29",
+      "category": "影视动态",
+      "summary": "【剧版《哈利·波特》首集三天吸引 4680 万观众，刷新 HBO 全",
+      "content": "【剧版《哈利·波特》首集三天吸引 4680 万观众，刷新 HBO 全",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15MWY4SXhiUlJvcUs4Skt2dVBURWg4QjBsSl9uSzBCZ3NJSTVnTGZuRWR0TUZBZFY2bVFDYkpGUGxmaXQxWF9TdkZNaWU?oc=5"
+    },
+    {
       "id": "67de89a6",
       "title": "新版《哈利·波特》斯内普选角再掀争议 JK罗琳亲自反击网友 - 澳洲",
       "date": "2026-12-29",
@@ -221,6 +221,26 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd2ttS3g1Qklzb2NGZ0Q4dzhfN2VybmNSLS1QVXUyUmV3eXBtRzhrN25vUzNoM25TMUdwOER6bEJNaDlPcDFQS2sxd0JkQlF6eTFMdF94OEVMTnk5emlyTmcxNi1zU2RLR0VkbWJHdUpaNk5fRkU2S09oYXUxcC1fUGRWdm1JVVVJdmZ5S0loREdYNGk2VmtyVllmbFlWMUowdDdWczN3NFpNaHlTQ2dWTmhDdGY3SjVjN0NIbDA5Z05rQXE3bEhnZlVrWjQzSGhoTk9mZ2I2VXZvM3NnSUtyVDRHQVBHY19ZT2NCbFZUeVB4NjVnSnF0YzlRNEU?oc=5"
+    },
+    {
+      "id": "149573af",
+      "title": "HBO新版哈利波特选角引热议 新荣恩不爱看书再现经典 - VanPeople",
+      "date": "2026-12-29",
+      "category": "影视动态",
+      "summary": "HBO新版哈利波特选角引热议 新荣恩不爱看书再现经典",
+      "content": "HBO新版哈利波特选角引热议 新荣恩不爱看书再现经典",
+      "image": "📺",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uUE9NQVpfdXZKVmJHU3lPUGFkdG1ETTFTY0s4aTdHRElYNzVoME1hZXlVckZlZ3huakxrX0xVUF9GRHZid2dMV0xFTmF4bXNr?oc=5"
     },
     {
       "id": "5075c3cf",
@@ -303,6 +323,46 @@
       "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSWRtZ0RnN0pwcktyeXRwT1RHdXJ4U2hfSGh1blB0cXlLTkZDTHVDN2x5NkxXUXNPNWxob2lzNWpTcmptMVNLdmtlWklobFl6VjkySmNBLVRnUVJ1VW80a2pCQ2lnYUZfVDRYYUxtVzRlSElIOWotdTd4TGo2dTE2YjZPMDF4ODVZY2FDc3lWU3U2aDNha0NkSFpwWWVrQUhWRVFiVkoxR1NrRWZiemhQd3lhMEU2UQ?oc=5"
     },
     {
+      "id": "ebb14a07",
+      "title": "#剧版哈利波特不够看#剧版哈利波特还没正式开播，就已经觉得不够看了，想看到更完整的霍格沃茨生活和魔法世界细节。 ​ - 新浪网",
+      "date": "2026-12-29",
+      "category": "综合资讯",
+      "summary": "#剧版哈利波特不够看#剧版哈利波特还没正式开播，就已经觉得不够看了，想看到更完整的霍格沃茨生活和魔法世界细节。 ​",
+      "content": "#剧版哈利波特不够看#剧版哈利波特还没正式开播，就已经觉得不够看了，想看到更完整的霍格沃茨生活和魔法世界细节。 ​",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjNFBQWUpXY3dlNHB0ZEU2MW5WR1pwbmNOc3R6TlRIV1FJS2g3UjYtR2tYYzR0ZVcyTUhsZVo5ZlctYVRSRHNoM3RWQ0NDbjJLRlF6N3E2T1hiQ0h4SG5IYmduTQ?oc=5"
+    },
+    {
+      "id": "935a4414",
+      "title": "邓布利多扮演者：十年首要任务是活下去，陪在孩子们身边|多米尼克·麦克劳克林|约翰·利思戈|哈利·波特|邓布利多_新浪新闻 - 新浪网",
+      "date": "2026-12-29",
+      "category": "综合资讯",
+      "summary": "邓布利多扮演者：十年首要任务是活下去，陪在孩子们身边|多米尼克·麦克劳克林|约翰·利思戈|哈利·波特|邓布利多_新浪新闻",
+      "content": "邓布利多扮演者：十年首要任务是活下去，陪在孩子们身边|多米尼克·麦克劳克林|约翰·利思戈|哈利·波特|邓布利多_新浪新闻",
+      "image": "📰",
+      "relatedLinks": [
+        {
+          "label": "📚 原著百科",
+          "path": "/books"
+        },
+        {
+          "label": "🧙 人物百科",
+          "path": "/characters"
+        }
+      ],
+      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10OUViUmluVHQ2SDE3VlQ2YUg3VEFCYW1ObVpkNVo2R2NIZkdMakhhWmV0NWlCZDNQcFBvYU1TRGRXTGpmdGphbkJkM3BGcE1wcDRBdVhXUXZfeWdPU1N3aDFVMA?oc=5"
+    },
+    {
       "id": "c308c8ed",
       "title": "从魔法到算法：文学、技术与人的对谈学术沙龙举办 - 新浪网",
       "date": "2026-12-29",
@@ -341,66 +401,6 @@
         }
       ],
       "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqR2NxU3N2OFdtZWpQNVJXZTE4cDZmeW5BQ3ZxcHNWOFBaSUJyM1FzRWdoSTZnTWRwbndERGsyY1AtNXhHSmZvaVlHV21xTnVTLVREcWIyMzhST2VEZFlad0NNdVo5MWFoaGfSAWdBVV95cUxPc3dCd3JkRFlhMWx5N3RtTndTUzZSNXdyMzUySDZ6TTBRaGNLbU1lYzlHZ21fUXE0SUdYMWhrOGo1OEhrLXlZb0ZnTkh0NHpoVVpGOG9fSWprR1JzZTN4UEVjUk9LSkRn?oc=5"
-    },
-    {
-      "id": "45cff695",
-      "title": "《哈利波特》剧集成收视冠军 粉丝最想Cillian Murphy演佛地魔 - 香港01",
-      "date": "2026-12-29",
-      "category": "影视动态",
-      "summary": "《哈利波特》剧集成收视冠军 粉丝最想Cillian Murphy演佛地魔",
-      "content": "《哈利波特》剧集成收视冠军 粉丝最想Cillian Murphy演佛地魔",
-      "image": "📺",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOaUNxVklTUU9Ya2phMmdkcWRNVjdTMlFSR3M1Nks3bDliMk15YWdyMVVNVTJPRzY0ZGJnREFCeXdEUU5SdHJ5OGFzOGw2bGU3SDY5eVVYX0J4eVd2NU9vZ2FfTlZZQ0tjRjlRUDZrdnEzeF9rSWhtQ3VOR055czhKc0plVXdUdS1Sb1lPd1JHWU9qbHZpMlFsUWx1T0hsaWowY1FYR09Ia1Jjc0hkNnRYeXpvN3p3VC1uVEFqVzRnYUk3aDVscXA4bGdfVXF6eTduNUI2YlRNSko2T0VrOWJ4V0ZpU3RqYV96ODN2NWlCODN6MjBHQkdoY0hJR29OSjhBb3lSbnFFQUdJWmlVNjBSTzI1bVlwNVN0clJLT25UcUpOTUdqUWh2VDFTZjNuaklBeFdkdEROcXdrWHZ3eEFENTNHRlVZU25Cazd4dFVlelJ1d0tGZFg4REpCOA?oc=5"
-    },
-    {
-      "id": "7977bfe4",
-      "title": "#剧版哈利波特首映礼#剧版《哈利·波特》在伦敦举行全球首映礼，“哈利”多米尼克·麦克劳克林亮相 - 新浪网",
-      "date": "2026-12-29",
-      "category": "综合资讯",
-      "summary": "#剧版哈利波特首映礼#剧版《哈利·波特》在伦敦举行全球首映礼，“哈利”多米尼克·麦克劳克林亮相",
-      "content": "#剧版哈利波特首映礼#剧版《哈利·波特》在伦敦举行全球首映礼，“哈利”多米尼克·麦克劳克林亮相",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiLWU1SU13T0hiNGlPSjJGbmdIbkJjWGU4RmM5bVE3bloycUFPa2dXWUJqcW16TEJQT28zZy1Db0E2R010UVgxZlotNnhIcUxBYjI5c1VQUThPS052UEEyM0lRSQ?oc=5"
-    },
-    {
-      "id": "935a4414",
-      "title": "邓布利多扮演者：十年首要任务是活下去，陪在孩子们身边|多米尼克·麦克劳克林|约翰·利思戈|哈利·波特|邓布利多_新浪新闻 - 新浪网",
-      "date": "2026-12-29",
-      "category": "综合资讯",
-      "summary": "邓布利多扮演者：十年首要任务是活下去，陪在孩子们身边|多米尼克·麦克劳克林|约翰·利思戈|哈利·波特|邓布利多_新浪新闻",
-      "content": "邓布利多扮演者：十年首要任务是活下去，陪在孩子们身边|多米尼克·麦克劳克林|约翰·利思戈|哈利·波特|邓布利多_新浪新闻",
-      "image": "📰",
-      "relatedLinks": [
-        {
-          "label": "📚 原著百科",
-          "path": "/books"
-        },
-        {
-          "label": "🧙 人物百科",
-          "path": "/characters"
-        }
-      ],
-      "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10OUViUmluVHQ2SDE3VlQ2YUg3VEFCYW1ObVpkNVo2R2NIZkdMakhhWmV0NWlCZDNQcFBvYU1TRGRXTGpmdGphbkJkM3BGcE1wcDRBdVhXUXZfeWdPU1N3aDFVMA?oc=5"
     }
   ]
 }
